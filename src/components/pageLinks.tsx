@@ -4,8 +4,8 @@ import clsx from 'clsx'
 import { Border } from '@/components/border'
 import { Container } from '@/components/container'
 import { FadeIn, FadeInStagger } from '@/components/fadeIn'
-import { GridPattern } from '@/components/GridPattern'
-import { SectionIntro } from '@/components/SectionIntro'
+import { GridPattern } from '@/components/gridPattern'
+import { SectionIntro } from '@/components/sectionIntro'
 import { formatDate } from '@/lib/formatDate'
 
 function ArrowIcon(props: React.ComponentPropsWithoutRef<'svg'>) {
