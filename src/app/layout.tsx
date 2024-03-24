@@ -17,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="h-full bg-neutral-950 text-base antialiased">
       <body className={inter.className}>
         <Navbar />
         {children}
