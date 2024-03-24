@@ -5,6 +5,7 @@ import { Dialog } from '@headlessui/react'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from "next/image"
 import updraftLogo from '../../public/images/updraftLogo.svg'
+import Link from "next/link"
 
 // <----- Remove unnecessary imports ----->
 // import updraftLogoV1 from '../../public/images/updraftLogoV1.svg'
@@ -24,12 +25,12 @@ export default function Navbar() {
   return (
     <header className="bg-white">
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
-        <a href="#" className="-m-1.5 p-1.5">
+        <Link href="/" className="-m-1.5 p-1.5">
           <span className="sr-only">Your Company</span>
           {/* <----- Remove unnecessary imports -----> */}
           {/* <Image className="h-16 w-20" src={updraftLogo} alt="" /> */}
           <Image className="h-12 w-auto" src={updraftLogo} alt="" />
-        </a>
+        </Link>
         <div className="flex lg:hidden">
           <button
             type="button"
