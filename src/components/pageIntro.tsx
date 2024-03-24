@@ -16,7 +16,7 @@ export function PageIntro({
 }) {
   return (
     <Container
-      className={clsx('mt-24 sm:mt-32 lg:mt-40', centered && 'text-center')}
+      className={clsx('pt-24 sm:pt-32 lg:pt-40', centered && 'text-center')}
     >
       <FadeIn>
         <h1>
