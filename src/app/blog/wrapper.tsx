@@ -1,8 +1,8 @@
 // import { ContactSection } from '@/components/ContactSection'
 import { Container } from '@/components/container'
-// import { FadeIn } from '@/components/FadeIn'
+import { FadeIn } from '@/components/fadeIn'
 import { MDXComponents } from '@/components/MDXComponents'
-import { PageLinks } from '@/components/PageLinks'
+import { PageLinks } from '@/components/pageLinks'
 import { formatDate } from '@/lib/formatDate'
 import { type Article, type MDXEntry, loadArticles } from '@/lib/mdx'
 
@@ -21,7 +21,7 @@ export default async function BlogArticleWrapper({
   return (
     <>
       <Container as="article" className="mt-24 sm:mt-32 lg:mt-40">
-        {/* <FadeIn> */}
+        <FadeIn>
           <header className="mx-auto flex max-w-5xl flex-col text-center">
             <h1 className="mt-6 font-display text-5xl font-medium tracking-tight text-neutral-950 [text-wrap:balance] sm:text-6xl">
               {article.title}
@@ -36,13 +36,13 @@ export default async function BlogArticleWrapper({
               by {article.author.name}, {article.author.role}
             </p>
           </header>
-        {/* </FadeIn> */}
+        </FadeIn>
 
-        {/* <FadeIn> */}
+        <FadeIn>
           <MDXComponents.wrapper className="mt-24 sm:mt-32 lg:mt-40">
             {children}
           </MDXComponents.wrapper>
-        {/* </FadeIn> */}
+        </FadeIn>
       </Container>
 
       {moreArticles.length > 0 && (
@@ -53,7 +53,7 @@ export default async function BlogArticleWrapper({
         />
       )}
 
-      <ContactSection />
+      {/* <ContactSection /> */}
     </>
   )
 }
