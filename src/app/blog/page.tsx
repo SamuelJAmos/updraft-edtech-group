@@ -21,7 +21,7 @@ export default async function Blog() {
   let articles = await loadArticles()
 
   return (
-    <div className="bg-white">
+    <>
       <PageIntro eyebrow="Blog" title="The latest articles and news">
         <p>
           Stay up-to-date with the latest industry news as our marketing teams
@@ -84,6 +84,6 @@ export default async function Blog() {
       </Container>
 
       {/* <ContactSection /> */}
-    </div>
+    </>
   )
 }

@@ -17,9 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    // <html lang="en" className="h-full bg-neutral-950 text-base antialiased">
     <html lang="en">
-      {/* <body className="flex min-h-full flex-col"> */}
       <body className={inter.className}>
         <Navbar />
         {children}
