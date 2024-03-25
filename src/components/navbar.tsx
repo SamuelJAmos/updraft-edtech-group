@@ -7,11 +7,20 @@ import Image from "next/image"
 import updraftLogo from '@/images/logo/updraftLogo.svg'
 import Link from "next/link"
 
+// Navigation links will be for the MAIN page
+// button on the right will be for events
+// Discuss the ORDER in which these links should appear. 
+// What story/journey do we want?
+// Initial thoughts Services -> Team -> About Us -> Contact
+
+// Remove services -> move About to the services section
+
 const navigation = [
-  { name: 'Events', href: '/blog' },
-  { name: 'Features', href: '#' },
-  { name: 'Marketplace', href: '#' },
-  { name: 'Company', href: '#' },
+  { name: 'About Us', href: '#' },
+  { name: 'Team', href: '#' },
+  { name: 'Services', href: '#' },
+  // About Us could be showcasing the value prop, mission statement, & strengths and values
+  { name: 'Contact', href: '#' },
 ]
 
 export default function Navbar() {
@@ -22,7 +31,7 @@ export default function Navbar() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
         <Link href="/" className="-m-1.5 p-1.5">
           <span className="sr-only">Your Company</span>
-          <Image className="h-12 w-auto" src={updraftLogo} alt="" />
+          <Image className="h-12 w-auto" src={updraftLogo} alt="Updraft Education Group" />
         </Link>
         <div className="flex lg:hidden">
           <button
@@ -40,9 +49,12 @@ export default function Navbar() {
               {item.name}
             </Link>
           ))}
-          {/* <a href="#" className="text-sm font-semibold leading-6 text-gray-900">
-            Log in <span aria-hidden="true">&rarr;</span>
-          </a> */}
+          {/* This tag can be for events. It can be shown once there are events. */}
+          {/* Is it okay to just leave it as events??? */}
+          {/* If so, we can display the MOST current event... Show example on hero component */}
+          <Link href="#" className="text-sm font-semibold leading-6 text-gray-900">
+            Events <span aria-hidden="true">&rarr;</span>
+          </Link>
         </div>
       </nav>
       <Dialog as="div" className="lg:hidden" open={mobileMenuOpen} onClose={setMobileMenuOpen}>
