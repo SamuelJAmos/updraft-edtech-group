@@ -17,11 +17,11 @@ import { smoothScroll } from "@/lib/smoothScroll"
 // Remove services -> move About to the services section
 
 const navigation = [
-  { name: 'About Us', href: '#' },
+  { name: 'About Us', href: '#about-us' },
   { name: 'Team', href: '#' },
   { name: 'Services', href: '#services' },
   // About Us could be showcasing the value prop, mission statement, & strengths and values
-  { name: 'Contact', href: '#' }
+  { name: 'Contact', href: '#contact-us' }
 ]
 
 export default function Navbar() {
@@ -100,14 +100,14 @@ export default function Navbar() {
                   </Link>
                 ))}
               </div>
-              {/* <div className="py-6">
-                <a
-                  href="#"
+              <div className="py-6">
+                <Link
+                  href="/events"
                   className="-mx-3 block rounded-lg px-3 py-2.5 text-base font-semibold leading-7 text-gray-900 hover:bg-gray-50"
                 >
-                  Log in
-                </a>
-              </div> */}
+                  Events
+                </Link>
+              </div>
             </div>
           </div>
         </Dialog.Panel>
