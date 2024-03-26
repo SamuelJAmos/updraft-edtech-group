@@ -28,7 +28,7 @@ const features = [
 
 export default function Services() {
     return (
-        <div className="bg-white ">
+        <section id="services" className="bg-white ">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
                 <div className=" px-6 py-24 sm:py-32 lg:px-8">
                     <div id="services" className="mx-auto max-w-2xl text-center">
@@ -53,6 +53,6 @@ export default function Services() {
                     </dl>
                 </div>
             </div>
-        </div>
+        </section>
     )
 }

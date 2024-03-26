@@ -6,14 +6,56 @@ const people = [
         'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
       linkedinUrl: '#',
     },
+    {
+      name: 'Lindsay Walton1',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
+    {
+      name: 'Lindsay Walton2',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
+    {
+      name: 'Lindsay Walton3',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
+    {
+      name: 'Lindsay Walton4',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
+    {
+      name: 'Lindsay Walton5',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
+    {
+      name: 'Lindsay Walton6',
+      role: 'Front-end Developer',
+      imageUrl:
+        'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+      linkedinUrl: '#',
+    },
     // More people...
   ]
   
   export default function Team() {
     return (
-      <div className="bg-white py-24 sm:py-32">
+      <section id="team" className="bg-white py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div id="team" className="mx-auto max-w-2xl lg:mx-0">
+          <div id="team" className="mx-auto max-w-2xl lg:mx-0 pt-3">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Our team</h2>
             <p className="mt-6 text-lg leading-8 text-gray-600">
               We’re a dynamic group of individuals who are passionate about what we do and dedicated to delivering the
@@ -47,7 +89,7 @@ const people = [
             ))}
           </ul>
         </div>
-      </div>
+      </section>
     )
   }
   

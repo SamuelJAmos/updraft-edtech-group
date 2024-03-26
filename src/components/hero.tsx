@@ -1,14 +1,7 @@
-// LINE 22 - 28: Could be used to display future events (link to the "blog") (We will be here...) 
-// That change would replace blogs being listed on the home page and would allow that to be a seperate page
-
-// Sticky scroll is kinda weird... look into transitions down a bit. the navbar being sticky would help
-// Should the navbar be sticky?
-// Should the hero section be serpate from the about us...
-
 export default function Hero() {
 
     return (
-        <div id="about-us" className="bg-white">
+        <section id="about-us" className="bg-white">
 
             <div className="relative isolate px-6 lg:px-8">
                 {/* <div
@@ -69,6 +62,6 @@ export default function Hero() {
                     />
                 </div> */}
             </div>
-        </div>
+        </section>
     )
 }

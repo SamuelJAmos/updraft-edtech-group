@@ -6,7 +6,8 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from "next/image"
 import updraftLogo from '@/images/logo/updraftLogo.svg'
 import Link from "next/link"
-import { smoothScroll } from "@/lib/smoothScroll"
+import { useRouter, usePathname } from 'next/navigation';
+import { useSmoothScroll } from "@/hooks/useSmoothScroll"
 
 // Navigation links will be for the MAIN page
 // button on the right will be for events
@@ -17,18 +18,29 @@ import { smoothScroll } from "@/lib/smoothScroll"
 // Remove services -> move About to the services section
 
 const navigation = [
-  { name: 'About Us', href: '#about-us' },
-  { name: 'Team', href: '#team' },
-  { name: 'Services', href: '#services' },
-  // About Us could be showcasing the value prop, mission statement, & strengths and values
-  { name: 'Contact', href: '#contact-us' }
-]
+  { name: 'About Us', href: '/#about-us' },
+  { name: 'Team', href: '/#team' },
+  { name: 'Services', href: '/#services' },
+  { name: 'Contact', href: '/#contact-us' },
+];
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const router = useRouter();
+  const pathname = usePathname();
+  const { scrollTo } = useSmoothScroll();
+
+  const handleLinkClick = (href: string) => {
+    if (pathname !== '/') {
+      router.push(href);
+    } else {
+      const id = href.slice(2);
+      scrollTo(id);
+    }
+  };
 
   return (
-    <header className="bg-white">
+    <header className="bg-slate-400 sticky top-0 z-10">
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5">
@@ -49,14 +61,15 @@ export default function Navbar() {
         </div>
         <div className="hidden lg:flex lg:gap-x-12">
           {navigation.map((item) => (
-            <Link key={item.name}
+            <Link
+              key={item.name}
               href={item.href}
+              className="text-sm font-semibold leading-6 text-gray-900"
               onClick={(e) => {
-                e.preventDefault()
-                smoothScroll(item.href, 50)
-              }
-              }
-              className="text-sm font-semibold leading-6 text-gray-900">
+                e.preventDefault();
+                handleLinkClick(item.href);
+              }}
+            >
               {item.name}
             </Link>
           ))}
