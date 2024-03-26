@@ -1,9 +1,10 @@
-export function smoothScroll(href: string): void {
-        const target = document.querySelector(href) as HTMLElement;
-        if (target) {
-            window.scrollTo({
-                top: target.offsetTop,
-                behavior: 'smooth',
-            });
-        }
+export function smoothScroll(href: string, offset: number = 0): void {
+    const target = document.querySelector(href) as HTMLElement;
+    if (target) {
+      const targetPosition = target.offsetTop - offset;
+      window.scrollTo({
+        top: targetPosition,
+        behavior: 'smooth',
+      });
     }
+  }

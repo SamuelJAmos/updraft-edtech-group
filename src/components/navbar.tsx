@@ -6,6 +6,7 @@ import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Image from "next/image"
 import updraftLogo from '@/images/logo/updraftLogo.svg'
 import Link from "next/link"
+import { smoothScroll } from "@/lib/smoothScroll"
 
 // Navigation links will be for the MAIN page
 // button on the right will be for events
@@ -18,7 +19,7 @@ import Link from "next/link"
 const navigation = [
   { name: 'About Us', href: '#' },
   { name: 'Team', href: '#' },
-  { name: 'Services', href: '#' },
+  { name: 'Services', href: '#services' },
   // About Us could be showcasing the value prop, mission statement, & strengths and values
   { name: 'Contact', href: '#' }
 ]
@@ -45,7 +46,14 @@ export default function Navbar() {
         </div>
         <div className="hidden lg:flex lg:gap-x-12">
           {navigation.map((item) => (
-            <Link key={item.name} href={item.href} className="text-sm font-semibold leading-6 text-gray-900">
+            <Link key={item.name}
+              href={item.href}
+              onClick={(e) => {
+                e.preventDefault()
+                smoothScroll(item.href, 50)
+              }
+              }
+              className="text-sm font-semibold leading-6 text-gray-900">
               {item.name}
             </Link>
           ))}
