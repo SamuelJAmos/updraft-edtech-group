@@ -22,7 +22,7 @@ export default async function BlogArticleWrapper({
     <>
       <Container as="article" className="p-24 sm:p-32 lg:p-40 bg-white">
         <FadeIn>
-          <header className="mx-auto flex max-w-5xl flex-col text-center">
+          <header className="flex max-w-5xl flex-col text-center">
             <h1 className="mt-6 font-display text-5xl font-medium tracking-tight text-neutral-950 [text-wrap:balance] sm:text-6xl">
               {article.title}
             </h1>

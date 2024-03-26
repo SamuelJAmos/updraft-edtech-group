@@ -20,7 +20,7 @@ const navigation = [
   { name: 'Team', href: '#' },
   { name: 'Services', href: '#' },
   // About Us could be showcasing the value prop, mission statement, & strengths and values
-  { name: 'Contact', href: '#' },
+  { name: 'Contact', href: '#' }
 ]
 
 export default function Navbar() {
@@ -52,7 +52,7 @@ export default function Navbar() {
           {/* This tag can be for events. It can be shown once there are events. */}
           {/* Is it okay to just leave it as events??? */}
           {/* If so, we can display the MOST current event... Show example on hero component */}
-          <Link href="#" className="text-sm font-semibold leading-6 text-gray-900">
+          <Link href="/blog" className="text-sm font-semibold leading-6 text-gray-900">
             Events <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
