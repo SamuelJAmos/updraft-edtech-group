@@ -18,7 +18,7 @@ import { smoothScroll } from "@/lib/smoothScroll"
 
 const navigation = [
   { name: 'About Us', href: '#about-us' },
-  { name: 'Team', href: '#' },
+  { name: 'Team', href: '#team' },
   { name: 'Services', href: '#services' },
   // About Us could be showcasing the value prop, mission statement, & strengths and values
   { name: 'Contact', href: '#contact-us' }
