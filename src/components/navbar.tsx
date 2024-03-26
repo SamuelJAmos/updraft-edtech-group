@@ -30,10 +30,13 @@ export default function Navbar() {
   return (
     <header className="bg-white">
       <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
-        <Link href="/" className="-m-1.5 p-1.5">
-          <span className="sr-only">Your Company</span>
-          <Image className="h-12 w-auto" src={updraftLogo} alt="Updraft Education Group" />
-        </Link>
+        <div className="flex lg:flex-1">
+          <Link href="/" className="-m-1.5 p-1.5">
+            <span className="sr-only">Your Company</span>
+            <Image className="h-12 w-auto" src={updraftLogo} alt="Updraft Education Group" />
+          </Link>
+        </div>
+
         <div className="flex lg:hidden">
           <button
             type="button"
@@ -60,6 +63,8 @@ export default function Navbar() {
           {/* This tag can be for events. It can be shown once there are events. */}
           {/* Is it okay to just leave it as events??? */}
           {/* If so, we can display the MOST current event... Show example on hero component */}
+        </div>
+        <div className="hidden lg:flex lg:flex-1 lg:justify-end">
           <Link href="/events" className="text-sm font-semibold leading-6 text-gray-900">
             Events <span aria-hidden="true">&rarr;</span>
           </Link>
