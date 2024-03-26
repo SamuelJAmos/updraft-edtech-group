@@ -52,7 +52,7 @@ export default function Navbar() {
           {/* This tag can be for events. It can be shown once there are events. */}
           {/* Is it okay to just leave it as events??? */}
           {/* If so, we can display the MOST current event... Show example on hero component */}
-          <Link href="/blog" className="text-sm font-semibold leading-6 text-gray-900">
+          <Link href="/events" className="text-sm font-semibold leading-6 text-gray-900">
             Events <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>

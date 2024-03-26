@@ -67,8 +67,8 @@ export default async function config() {
         [
           unifiedConditional,
           [
-            new RegExp(`^${escapeStringRegexp(path.resolve('src/app/blog'))}`),
-            [[remarkMDXLayout, '@/app/blog/wrapper', 'article']],
+            new RegExp(`^${escapeStringRegexp(path.resolve('src/app/events'))}`),
+            [[remarkMDXLayout, '@/app/events/wrapper', 'article']],
           ],
           [
             new RegExp(`^${escapeStringRegexp(path.resolve('src/app/work'))}`),
