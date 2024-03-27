@@ -1,11 +1,11 @@
-name: Build Test
+name: CI - Build and Security Checks
 
 on:
   pull_request:
     branches: [ "staging", "main" ]
 
 jobs:
-  build:
+  build-and-security:
     runs-on: ubuntu-latest
 
     strategy:
@@ -29,3 +29,6 @@ jobs:
 
     - name: Build
       run: npm run build
+
+    - name: Security
+      run: npm audit

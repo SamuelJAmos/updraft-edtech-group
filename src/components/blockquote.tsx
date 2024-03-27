@@ -5,7 +5,7 @@ import { Border } from '@/components/border'
 
 type ImagePropsWithOptionalAlt = Omit<ImageProps, 'alt'> & { alt?: string }
 
-function BlockquoteWithImage({
+export function BlockquoteWithImage({
   author,
   children,
   className,
@@ -44,7 +44,7 @@ function BlockquoteWithImage({
   )
 }
 
-function BlockquoteWithoutImage({
+export function BlockquoteWithoutImage({
   author,
   children,
   className,
