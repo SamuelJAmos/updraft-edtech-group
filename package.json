@@ -30,7 +30,6 @@
       "remark-rehype-wrap": "^0.0.4",
       "remark-unwrap-images": "^4.0.0",
       "sharp": "^0.33.3",
-      "shiki": "^1.2.0",
       "unified-conditional": "^0.0.2",
       "@types/node": "^20.11.30",
       "@types/react": "^18.2.69",
