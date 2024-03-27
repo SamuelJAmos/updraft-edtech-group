@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react'
-import { BlockquoteWithImage } from "@/components/blockquote"
+import { BlockquoteWithImage } from '@/components/blockquote'
 
 test('renders without crashing', () => {
   const mockProps = {

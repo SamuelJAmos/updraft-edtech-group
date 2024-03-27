@@ -1,17 +1,17 @@
-"use client"
+'use client'
 
 import { useState } from 'react'
 import { Dialog } from '@headlessui/react'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
-import Image from "next/image"
+import Image from 'next/image'
 import updraftLogo from '@/images/logo/updraftLogo.svg'
-import Link from "next/link"
-import { useRouter, usePathname } from 'next/navigation';
-import { useSmoothScroll } from "@/hooks/useSmoothScroll"
+import Link from 'next/link'
+import { useRouter, usePathname } from 'next/navigation'
+import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 
 // Navigation links will be for the MAIN page
 // button on the right will be for events
-// Discuss the ORDER in which these links should appear. 
+// Discuss the ORDER in which these links should appear.
 // What story/journey do we want?
 // Initial thoughts Services -> Team -> About Us -> Contact
 
@@ -22,30 +22,37 @@ const navigation = [
   { name: 'Team', href: '/#team' },
   { name: 'Services', href: '/#services' },
   { name: 'Contact', href: '/#contact-us' },
-];
+]
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const router = useRouter();
-  const pathname = usePathname();
-  const { scrollTo } = useSmoothScroll();
+  const router = useRouter()
+  const pathname = usePathname()
+  const { scrollTo } = useSmoothScroll()
 
   const handleLinkClick = (href: string) => {
     if (pathname !== '/') {
-      router.push(href);
+      router.push(href)
     } else {
-      const id = href.slice(2);
-      scrollTo(id);
+      const id = href.slice(2)
+      scrollTo(id)
     }
-  };
+  }
 
   return (
-    <header className="bg-slate-400 sticky top-0 z-10">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
+    <header className="sticky top-0 z-10 bg-slate-400">
+      <nav
+        className="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8"
+        aria-label="Global"
+      >
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Your Company</span>
-            <Image className="h-12 w-auto" src={updraftLogo} alt="Updraft Education Group" />
+            <Image
+              className="h-12 w-auto"
+              src={updraftLogo}
+              alt="Updraft Education Group"
+            />
           </Link>
         </div>
 
@@ -66,8 +73,8 @@ export default function Navbar() {
               href={item.href}
               className="text-sm font-semibold leading-6 text-gray-900"
               onClick={(e) => {
-                e.preventDefault();
-                handleLinkClick(item.href);
+                e.preventDefault()
+                handleLinkClick(item.href)
               }}
             >
               {item.name}
@@ -78,18 +85,30 @@ export default function Navbar() {
           {/* If so, we can display the MOST current event... Show example on hero component */}
         </div>
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-          <Link href="/events" className="text-sm font-semibold leading-6 text-gray-900">
+          <Link
+            href="/events"
+            className="text-sm font-semibold leading-6 text-gray-900"
+          >
             Events <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
       </nav>
-      <Dialog as="div" className="lg:hidden" open={mobileMenuOpen} onClose={setMobileMenuOpen}>
+      <Dialog
+        as="div"
+        className="lg:hidden"
+        open={mobileMenuOpen}
+        onClose={setMobileMenuOpen}
+      >
         <div className="fixed inset-0 z-10" />
         <Dialog.Panel className="fixed inset-y-0 right-0 z-10 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10">
           <div className="flex items-center justify-between">
             <Link href="/" className="-m-1.5 p-1.5">
               <span className="sr-only">Your Company</span>
-              <Image className="h-12 w-auto" src={updraftLogo} alt="Updraft Education Group" />
+              <Image
+                className="h-12 w-auto"
+                src={updraftLogo}
+                alt="Updraft Education Group"
+              />
             </Link>
             <button
               type="button"

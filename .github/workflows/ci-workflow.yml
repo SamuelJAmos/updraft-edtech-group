@@ -1,0 +1,40 @@
+name: Continuous Integration - Build, Test, Lint, Format, and Security Audit
+
+on:
+  pull_request:
+    branches: ['staging', 'main']
+
+jobs:
+  ci-pipeline:
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [18.x, 20.x]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: 'npm'
+
+      - name: Install Project Dependencies
+        run: npm install
+
+      - name: Validate Code Formatting with Prettier
+        run: npm run format
+
+      - name: Perform Linting Checks with ESLint
+        run: npm run lint
+
+      - name: Execute Unit Tests with Coverage
+        run: npm test -- --coverage
+
+      - name: Build Project for Production
+        run: npm run build
+
+      - name: Perform Security Audit with npm
+        run: npm audit
