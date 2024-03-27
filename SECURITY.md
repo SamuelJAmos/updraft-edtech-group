@@ -2,20 +2,21 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Only the latest version of our project is receiving security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| 1.0.x   | :white_check_mark: |
+| < 1.0   | :x:                |
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+We take security very seriously. If you have discovered a security issue with our project, we appreciate your help in disclosing it to us in a responsible manner.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+**Please do not create a GitHub issue for security vulnerabilities.**
+
+Instead, please send an email to us at security@example.com. We will review it and respond to you within 48 hours. Please include as much information as possible to help us understand the nature and scope of the possible issue.
+
+If the vulnerability is confirmed, we will release a patch as soon as possible depending on complexity but historically within a few days.
+
+Thank you for your contribution to the security of this project.
