@@ -1,29 +1,29 @@
 import { render, screen } from '@testing-library/react'
-import { FadeIn } from "@/components/fadeIn"
+import { FadeIn } from '@/components/fadeIn'
 
 beforeAll(() => {
   global.IntersectionObserver = class IntersectionObserver {
     constructor() {}
 
     disconnect() {
-      return null;
+      return null
     }
 
     observe() {
-      return null;
+      return null
     }
 
     takeRecords() {
-      return [];
+      return []
     }
 
     unobserve() {
-      return null;
+      return null
     }
 
-    root = null;
-    rootMargin = '';
-    thresholds = [0];
+    root = null
+    rootMargin = ''
+    thresholds = [0]
   }
 })
 
@@ -35,7 +35,7 @@ test('FadeIn component renders its children', () => {
   render(
     <FadeIn>
       <div>Test Child</div>
-    </FadeIn>
+    </FadeIn>,
   )
   expect(screen.getByText('Test Child')).toBeInTheDocument()
 })

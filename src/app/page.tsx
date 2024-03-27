@@ -1,7 +1,7 @@
-import Contact from "@/components/contact";
-import Hero from "@/components/hero";
-import Services from "@/components/services";
-import Team from "@/components/team";
+import Contact from '@/components/contact'
+import Hero from '@/components/hero'
+import Services from '@/components/services'
+import Team from '@/components/team'
 
 export default function Home() {
   return (
@@ -11,5 +11,5 @@ export default function Home() {
       <Services />
       <Contact />
     </main>
-  );
+  )
 }

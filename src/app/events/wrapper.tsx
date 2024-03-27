@@ -20,10 +20,10 @@ export default async function EventArticleWrapper({
 
   return (
     <>
-      <Container as="article" className="p-24 sm:p-32 lg:p-40 bg-white">
+      <Container as="article" className="bg-white p-24 sm:p-32 lg:p-40">
         <FadeIn>
           <header className="flex max-w-5xl flex-col text-center">
-            <h1 className="mt-6 font-display text-5xl font-medium tracking-tight text-neutral-950 [text-wrap:balance] sm:text-6xl">
+            <h1 className="font-display mt-6 text-5xl font-medium tracking-tight text-neutral-950 [text-wrap:balance] sm:text-6xl">
               {article.title}
             </h1>
             <time
@@ -39,7 +39,7 @@ export default async function EventArticleWrapper({
         </FadeIn>
 
         <FadeIn>
-          <MDXComponents.wrapper className="mt-24 sm:mt-32 lg:mt-40 text-neutral-950">
+          <MDXComponents.wrapper className="mt-24 text-neutral-950 sm:mt-32 lg:mt-40">
             {children}
           </MDXComponents.wrapper>
         </FadeIn>
@@ -47,7 +47,7 @@ export default async function EventArticleWrapper({
 
       {moreArticles.length > 0 && (
         <PageLinks
-          className="p-10  bg-white"
+          className="bg-white  p-10"
           title="More articles"
           pages={moreArticles}
         />
