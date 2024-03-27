@@ -2,7 +2,8 @@ name: Build Test
 
 on:
   pull_request:
-    branches: [ "testing", "main" ]
+    branches: [ "main" ]
+    # branches: [ "testing", "main" ]
 
 jobs:
   build:
@@ -10,7 +11,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [18.0.0, 20.3.0]
+        node-version: [18.x, 20.x]
 
     steps:
     - uses: actions/checkout@v4
