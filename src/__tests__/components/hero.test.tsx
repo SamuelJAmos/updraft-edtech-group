@@ -2,7 +2,7 @@ import { render, screen } from '@testing-library/react';
 import Hero from "@/components/hero";
 
 describe('Hero', () => {
-  it('renders without crashing', () => {
+  test('renders without crashing', () => {
     render(<Hero />);
 
     expect(screen.getByRole('heading', { name: /About Updraft Education Group/i })).toBeInTheDocument();

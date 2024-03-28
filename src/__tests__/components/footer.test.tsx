@@ -1,14 +1,3 @@
-// import { render, screen } from '@testing-library/react';
-// import Footer from '@/components/footer';
-
-// test('Footer component renders without crashing', () => {
-//     render(<Footer />);
-// });
-
-// test('Footer component renders expected text', () => {
-//     render(<Footer />);
-//     expect(screen.getByText(/© \d{4} My Company/)).toBeInTheDocument();
-// });
 import { render, screen } from '@testing-library/react';
 import Footer from '@/components/footer';
 
