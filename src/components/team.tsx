@@ -1,6 +1,7 @@
-import { teamMembers } from '@/data/teamMembers'
 import Image from "next/image"
 import Link from "next/link"
+
+import { teamMembers } from '@/data/teamMembers'
 
 export default function Team() {
   return (
