@@ -38,28 +38,42 @@ export interface Article {
   }
 }
 
-export interface CaseStudy {
-  date: string
-  client: string
-  title: string
-  description: string
-  summary: Array<string>
-  logo: ImageProps['src']
-  image: ImagePropsWithOptionalAlt
-  service: string
-  testimonial: {
-    author: {
-      name: string
-      role: string
-    }
-    content: string
-  }
-}
+// export interface Member {
+//   date: string
+//   title: string
+//   description: string
+//   name: string
+//   summary: Array<string>
+//   logo: ImageProps['src']
+//   image: ImagePropsWithOptionalAlt
+//   service: string
+// }
+// export interface CaseStudy {
+//   date: string
+//   client: string
+//   title: string
+//   description: string
+//   summary: Array<string>
+//   logo: ImageProps['src']
+//   image: ImagePropsWithOptionalAlt
+//   service: string
+//   testimonial: {
+//     author: {
+//       name: string
+//       role: string
+//     }
+//     content: string
+//   }
+// }
 
 export function loadArticles() {
   return loadEntries<Article>('events', 'article')
 }
 
-export function loadCaseStudies() {
-  return loadEntries<CaseStudy>('work', 'caseStudy')
-}
+// export function loadMembers() {
+//   return loadEntries<Member>('team', 'member')
+// }
+
+// export function loadCaseStudies() {
+//   return loadEntries<CaseStudy>('work', 'caseStudy')
+// }
