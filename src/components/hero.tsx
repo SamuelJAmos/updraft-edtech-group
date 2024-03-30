@@ -3,7 +3,7 @@ import { FadeIn } from "./fadeIn";
 
 export default function Hero() {
   return (
-    <Container as="section" id="about-us" className="bg-white">
+    <Container as="section" id="about-us">
       <FadeIn>
         <div className="relative isolate px-6 lg:px-8">
           {/* <div
