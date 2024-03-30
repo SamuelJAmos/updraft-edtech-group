@@ -12,6 +12,7 @@ import scottKinney from '@/images/team/sk-v1-headshot.png'
 import dustyMoore from '@/images/team/dm-v1-headshot.png'
 import jeffPatterson from '@/images/team/jp-v1-headshot.png'
 import benPowell from '@/images/team/bp-v1-headshot.png'
+import Link from "next/link"
 
 const people = [
   {
@@ -19,6 +20,7 @@ const people = [
     role: 'CEO and Founder, ClassLink',
     image: berjAikian,
     imageAlt: 'Berj Akian',
+    href: 'Berj-Akian',
     linkedinUrl: '#',
   },
   {
@@ -26,6 +28,7 @@ const people = [
     role: 'CEO, The Amos Group',
     image: chuckAmos,
     imageAlt: 'Chuck Amos',
+    href: 'Chuck-Amos',
     linkedinUrl: '#',
   },
   {
@@ -33,6 +36,7 @@ const people = [
     role: 'J.D. and C.P.A.',
     image: scottAnderson,
     imageAlt: 'Scott Anderson',
+    href: 'Scott-Anderson',
     linkedinUrl: '#',
   },
   {
@@ -40,13 +44,15 @@ const people = [
     role: 'Product and Strategy Executive, Renaissance',
     image: toddBrekhus,
     imageAlt: 'Todd Brekhus',
+    href: 'Todd-Brekhus',
     linkedinUrl: '#',
   },
   {
-    name: 'Deb deVries',
+    name: 'Deb DeVries',
     role: 'Consultant, Garwoods, LLC',
     image: debDevries,
-    imageAlt: 'Deb deVries',
+    imageAlt: 'Deb DeVries',
+    href: 'Deb-DeVries',
     linkedinUrl: '#',
   },
   {
@@ -54,6 +60,7 @@ const people = [
     role: 'Consultant, !Need company name!',
     image: kathyHurley,
     imageAlt: 'Kathy Hurley',
+    href: 'Kathy-Hurley',
     linkedinUrl: '#',
   },
   {
@@ -61,6 +68,7 @@ const people = [
     role: 'Investment Banking, Cherry Tree',
     image: chadJohnson,
     imageAlt: 'Chad Johnson',
+    href: 'Chad-Johnson',
     linkedinUrl: '#',
   },
   {
@@ -68,6 +76,7 @@ const people = [
     role: 'Consultant, Kellogg Consulting',
     image: lilKellogg,
     imageAlt: 'Lil Kellogg',
+    href: 'Lil-Kellogg',
     linkedinUrl: '#',
   },
   {
@@ -76,6 +85,7 @@ const people = [
     role: 'Operating Consultant and former CEO Discovery Education',
     image: scottKinney,
     imageAlt: 'Scott Kinney',
+    href: 'Scott-Kinney',
     linkedinUrl: '#',
   },
   {
@@ -83,6 +93,7 @@ const people = [
     role: 'CEO, iCEV',
     image: dustyMoore,
     imageAlt: 'Dusty Moore',
+    href: 'Dusty-Moore',
     linkedinUrl: '#',
   },
   {
@@ -90,6 +101,7 @@ const people = [
     role: 'CEO and Founder, Gaggle',
     image: jeffPatterson,
     imageAlt: 'Jeff Patterson',
+    href: 'Jeff-Patterson',
     linkedinUrl: '#',
   },
   {
@@ -97,6 +109,7 @@ const people = [
     role: 'Managing Director, EdBD Group',
     image: benPowell,
     imageAlt: 'Ben Powell',
+    href: 'Ben-Powell',
     linkedinUrl: '#',
   },
   // More people...
@@ -121,14 +134,16 @@ export default function Team() {
         >
           {people.map((person) => (
             <li key={person.name}>
-              <Image
-                className="aspect-[3/2] w-full rounded-2xl object-cover"
-                src={person.image}
-                alt={person.imageAlt}
-              />
-              <h3 className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">
-                {person.name}
-              </h3>
+              <Link href={person.href}>
+                <Image
+                  className="aspect-[3/2] w-full rounded-2xl object-cover"
+                  src={person.image}
+                  alt={person.imageAlt}
+                />
+                <h3 className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">
+                  {person.name}
+                </h3>
+              </Link>
               <p className="text-base leading-7 text-gray-600">{person.role}</p>
               <ul role="list" className="mt-6 flex gap-x-6">
                 <li>
