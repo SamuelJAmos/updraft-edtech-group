@@ -2,7 +2,7 @@ import clsx from 'clsx'
 
 import { Blockquote } from '@/components/blockquote'
 import { Border } from '@/components/border'
-import { GrayscaleTransitionImage } from '@/components/grayscaleTransitionImage'
+// import { GrayscaleTransitionImage } from '@/components/grayscaleTransitionImage'
 import { StatList, StatListItem } from '@/components/statList'
 import { TagList, TagListItem } from '@/components/tagList'
 
@@ -13,25 +13,25 @@ export const MDXComponents = {
   }: React.ComponentPropsWithoutRef<typeof Blockquote>) {
     return <Blockquote className={clsx('my-32', className)} {...props} />
   },
-  img: function Img({
-    className,
-    ...props
-  }: React.ComponentPropsWithoutRef<typeof GrayscaleTransitionImage>) {
-    return (
-      <div
-        className={clsx(
-          'rounded-4xl group isolate my-10 overflow-hidden bg-neutral-100 max-sm:-mx-6',
-          className,
-        )}
-      >
-        <GrayscaleTransitionImage
-          {...props}
-          sizes="(min-width: 768px) 42rem, 100vw"
-          className="aspect-[16/10] w-full object-cover"
-        />
-      </div>
-    )
-  },
+  // img: function Img({
+  //   className,
+  //   ...props
+  // }: React.ComponentPropsWithoutRef<typeof GrayscaleTransitionImage>) {
+  //   return (
+  //     <div
+  //       className={clsx(
+  //         'rounded-4xl group isolate my-10 overflow-hidden bg-neutral-100 max-sm:-mx-6',
+  //         className,
+  //       )}
+  //     >
+  //       <GrayscaleTransitionImage
+  //         {...props}
+  //         sizes="(min-width: 768px) 42rem, 100vw"
+  //         className="aspect-[16/10] w-full object-cover"
+  //       />
+  //     </div>
+  //   )
+  // },
   StatList({
     className,
     ...props
