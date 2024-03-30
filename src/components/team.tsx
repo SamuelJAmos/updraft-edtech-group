@@ -1,51 +1,102 @@
+import Image from "next/image"
+
+import berjAikian from '@/images/team/ba-v1-headshot.png'
+import chuckAmos from '@/images/team/ca-v1-headshot.png'
+import scottAnderson from '@/images/team/sa-v1-headshot.png'
+import toddBrekhus from '@/images/team/tb-v1-headshot.png'
+import debDevries from '@/images/team/dd-v1-headshot.png'
+import kathyHurley from '@/images/team/kh-v1-headshot.png'
+import chadJohnson from '@/images/team/cj-v1-headshot.png'
+import lilKellogg from '@/images/team/lk-v1-headshot.png'
+import scottKinney from '@/images/team/sk-v1-headshot.png'
+import dustyMoore from '@/images/team/dm-v1-headshot.png'
+import jeffPatterson from '@/images/team/jp-v1-headshot.png'
+import benPowell from '@/images/team/bp-v1-headshot.png'
+
 const people = [
   {
-    name: 'Lindsay Walton',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Berj Akian',
+    role: 'CEO and Founder, ClassLink',
+    image: berjAikian,
+    imageAlt: 'Berj Akian',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton1',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Chuck Amos',
+    role: 'CEO, The Amos Group',
+    image: chuckAmos,
+    imageAlt: 'Chuck Amos',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton2',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Scott Anderson',
+    role: 'J.D. and C.P.A.',
+    image: scottAnderson,
+    imageAlt: 'Scott Anderson',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton3',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Todd Brekhus',
+    role: 'Product and Strategy Executive, Renaissance',
+    image: toddBrekhus,
+    imageAlt: 'Todd Brekhus',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton4',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Deb deVries',
+    role: 'Consultant, Garwoods, LLC',
+    image: debDevries,
+    imageAlt: 'Deb deVries',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton5',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Kathy Hurley',
+    role: 'Consultant, !Need company name!',
+    image: kathyHurley,
+    imageAlt: 'Kathy Hurley',
     linkedinUrl: '#',
   },
   {
-    name: 'Lindsay Walton6',
-    role: 'Front-end Developer',
-    imageUrl:
-      'https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80',
+    name: 'Chad Johnson',
+    role: 'Investment Banking, Cherry Tree',
+    image: chadJohnson,
+    imageAlt: 'Chad Johnson',
+    linkedinUrl: '#',
+  },
+  {
+    name: 'Lil Kellogg',
+    role: 'Consultant, Kellogg Consulting',
+    image: lilKellogg,
+    imageAlt: 'Lil Kellogg',
+    linkedinUrl: '#',
+  },
+  {
+    name: 'Scott Kinney',
+    // The role is a little long causing the linkedin icons placement to be off, ask about this...
+    role: 'Operating Consultant and former CEO Discovery Education',
+    image: scottKinney,
+    imageAlt: 'Scott Kinney',
+    linkedinUrl: '#',
+  },
+  {
+    name: 'Dusty Moore',
+    role: 'CEO, iCEV',
+    image: dustyMoore,
+    imageAlt: 'Dusty Moore',
+    linkedinUrl: '#',
+  },
+  {
+    name: 'Jeff Patterson',
+    role: 'CEO and Founder, Gaggle',
+    image: jeffPatterson,
+    imageAlt: 'Jeff Patterson',
+    linkedinUrl: '#',
+  },
+  {
+    name: 'Ben Powell',
+    role: 'Managing Director, EdBD Group',
+    image: benPowell,
+    imageAlt: 'Ben Powell',
     linkedinUrl: '#',
   },
   // More people...
@@ -70,10 +121,10 @@ export default function Team() {
         >
           {people.map((person) => (
             <li key={person.name}>
-              <img
+              <Image
                 className="aspect-[3/2] w-full rounded-2xl object-cover"
-                src={person.imageUrl}
-                alt=""
+                src={person.image}
+                alt={person.imageAlt}
               />
               <h3 className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">
                 {person.name}
