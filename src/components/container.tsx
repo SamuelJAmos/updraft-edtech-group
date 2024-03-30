@@ -2,7 +2,7 @@ import clsx from 'clsx'
 
 type ContainerProps<T extends React.ElementType> = {
   as?: T
-  id: string
+  id?: string
   className?: string
   children: React.ReactNode
 }
