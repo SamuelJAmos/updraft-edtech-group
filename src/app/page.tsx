@@ -1,11 +1,11 @@
-import Contact from '@/components/contact'
 import Hero from '@/components/hero'
-import Services from '@/components/services'
 import Team from '@/components/team'
+import Services from '@/components/services'
+import Contact from '@/components/contact'
 
 export default function Home() {
   return (
-    <main>
+    <main className="bg-white">
       <Hero />
       <Team />
       <Services />

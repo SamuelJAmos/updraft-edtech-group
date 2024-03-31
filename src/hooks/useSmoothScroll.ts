@@ -1,4 +1,3 @@
-// // app/hooks/useSmoothScroll.ts
 import { useEffect } from 'react'
 import { smoothScroll } from '@/lib/smoothScroll'
 

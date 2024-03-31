@@ -1,10 +1,8 @@
 import { type Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-
 import { Border } from '@/components/border'
 import { Button } from '@/components/button'
-// import { ContactSection } from '@/components/ContactSection'
 import { Container } from '@/components/container'
 import { FadeIn } from '@/components/fadeIn'
 import { PageIntro } from '@/components/pageIntro'
@@ -82,8 +80,6 @@ export default async function Events() {
           ))}
         </div>
       </Container>
-
-      {/* <ContactSection /> */}
     </div>
   )
 }

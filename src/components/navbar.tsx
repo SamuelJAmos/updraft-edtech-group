@@ -9,14 +9,6 @@ import Link from 'next/link'
 import { useRouter, usePathname } from 'next/navigation'
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 
-// Navigation links will be for the MAIN page
-// button on the right will be for events
-// Discuss the ORDER in which these links should appear.
-// What story/journey do we want?
-// Initial thoughts Services -> Team -> About Us -> Contact
-
-// Remove services -> move About to the services section
-
 const navigation = [
   { name: 'About Us', href: '/#about-us' },
   { name: 'Team', href: '/#team' },
@@ -80,9 +72,6 @@ export default function Navbar() {
               {item.name}
             </Link>
           ))}
-          {/* This tag can be for events. It can be shown once there are events. */}
-          {/* Is it okay to just leave it as events??? */}
-          {/* If so, we can display the MOST current event... Show example on hero component */}
         </div>
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
           <Link
