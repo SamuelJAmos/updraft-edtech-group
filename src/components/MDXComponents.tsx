@@ -1,18 +1,18 @@
 import clsx from 'clsx'
 
-import { Blockquote } from '@/components/blockquote'
+// import { Blockquote } from '@/components/blockquote'
 import { Border } from '@/components/border'
 // import { GrayscaleTransitionImage } from '@/components/grayscaleTransitionImage'
 import { StatList, StatListItem } from '@/components/statList'
 import { TagList, TagListItem } from '@/components/tagList'
 
 export const MDXComponents = {
-  Blockquote({
-    className,
-    ...props
-  }: React.ComponentPropsWithoutRef<typeof Blockquote>) {
-    return <Blockquote className={clsx('my-32', className)} {...props} />
-  },
+  // Blockquote({
+  //   className,
+  //   ...props
+  // }: React.ComponentPropsWithoutRef<typeof Blockquote>) {
+  //   return <Blockquote className={clsx('my-32', className)} {...props} />
+  // },
   // img: function Img({
   //   className,
   //   ...props
