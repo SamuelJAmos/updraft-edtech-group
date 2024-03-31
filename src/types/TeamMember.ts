@@ -1,7 +1,7 @@
 export interface TeamMember {
     name: string;
     role: string;
-    pdf: any;
+    bio: any;
     image: any;
     imageAlt: string;
     slug: string;
