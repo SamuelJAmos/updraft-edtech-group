@@ -7,7 +7,7 @@ export default function Hero() {
       <Container as="section" id="about-us">
         <FadeIn>
           <div className="relative isolate px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl py-24 sm:py-32 lg:py-48">
+            <div className="mx-auto max-w-2xl py-24 sm:py-32 lg:py-56">
               <div className="text-center">
                 <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
                   About Updraft Education Group

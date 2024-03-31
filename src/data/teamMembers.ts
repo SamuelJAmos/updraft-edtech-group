@@ -16,25 +16,25 @@ import {
 } from '@/data/teamMemberImages'
 
 import {
-  berjAikianPdf,
-  chuckAmosPdf,
-  scottAndersonPdf,
-  toddBrekhusPdf,
-  debDevriesPdf,
-  kathyHurleyPdf,
-  chadJohnsonPdf,
-  lilKelloggPdf,
-  scottKinneyPdf,
-  dustyMoorePdf,
-  jeffPattersonPdf,
-  benPowellPdf
-} from '@/data/teamMemberPdfs'
+  berjAikianBio,
+  chuckAmosBio,
+  scottAndersonBio,
+  toddBrekhusBio,
+  debDevriesBio,
+  kathyHurleyBio,
+  chadJohnsonBio,
+  lilKelloggBio,
+  scottKinneyBio,
+  dustyMooreBio,
+  jeffPattersonBio,
+  benPowellBio
+} from '@/data/teamMemberBios'
 
 export const teamMembers: TeamMember[] = [
   {
     name: 'Berj Akian',
     role: 'CEO and Founder, ClassLink',
-    pdf: berjAikianPdf,
+    bio: berjAikianBio,
     image: berjAikianImg,
     imageAlt: 'Berj Akian',
     slug: 'Berj-Akian',
@@ -43,7 +43,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Chuck Amos',
     role: 'CEO, The Amos Group',
-    pdf: chuckAmosPdf,
+    bio: chuckAmosBio,
     image: chuckAmosImg,
     imageAlt: 'Chuck Amos',
     slug: 'Chuck-Amos',
@@ -52,7 +52,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Scott Anderson',
     role: 'J.D. and C.P.A.',
-    pdf: scottAndersonPdf,
+    bio: scottAndersonBio,
     image: scottAndersonImg,
     imageAlt: 'Scott Anderson',
     slug: 'Scott-Anderson',
@@ -61,7 +61,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Todd Brekhus',
     role: 'Product and Strategy Executive, Renaissance',
-    pdf: toddBrekhusPdf,
+    bio: toddBrekhusBio,
     image: toddBrekhusImg,
     imageAlt: 'Todd Brekhus',
     slug: 'Todd-Brekhus',
@@ -70,7 +70,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Deb DeVries',
     role: 'Consultant, Garwoods, LLC',
-    pdf: debDevriesPdf,
+    bio: debDevriesBio,
     image: debDevriesImg,
     imageAlt: 'Deb DeVries',
     slug: 'Deb-DeVries',
@@ -79,7 +79,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Kathy Hurley',
     role: 'Consultant, !Need company name!',
-    pdf: kathyHurleyPdf,
+    bio: kathyHurleyBio,
     image: kathyHurleyImg,
     imageAlt: 'Kathy Hurley',
     slug: 'Kathy-Hurley',
@@ -88,7 +88,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Chad Johnson',
     role: 'Investment Banking, Cherry Tree',
-    pdf: chadJohnsonPdf,
+    bio: chadJohnsonBio,
     image: chadJohnsonImg,
     imageAlt: 'Chad Johnson',
     slug: 'Chad-Johnson',
@@ -97,7 +97,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Lil Kellogg',
     role: 'Consultant, Kellogg Consulting',
-    pdf: lilKelloggPdf,
+    bio: lilKelloggBio,
     image: lilKelloggImg,
     imageAlt: 'Lil Kellogg',
     slug: 'Lil-Kellogg',
@@ -106,7 +106,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Scott Kinney',
     role: 'Operating Consultant and former CEO Discovery Education',
-    pdf: scottKinneyPdf,
+    bio: scottKinneyBio,
     image: scottKinneyImg,
     imageAlt: 'Scott Kinney',
     slug: 'Scott-Kinney',
@@ -115,7 +115,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Dusty Moore',
     role: 'CEO, iCEV',
-    pdf: dustyMoorePdf,
+    bio: dustyMooreBio,
     image: dustyMooreImg,
     imageAlt: 'Dusty Moore',
     slug: 'Dusty-Moore',
@@ -124,7 +124,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Jeff Patterson',
     role: 'CEO and Founder, Gaggle',
-    pdf: jeffPattersonPdf,
+    bio: jeffPattersonBio,
     image: jeffPattersonImg,
     imageAlt: 'Jeff Patterson',
     slug: 'Jeff-Patterson',
@@ -133,7 +133,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Ben Powell',
     role: 'Managing Director, EdBD Group',
-    pdf: benPowellPdf,
+    bio: benPowellBio,
     image: benPowellImg,
     imageAlt: 'Ben Powell',
     slug: 'Ben-Powell',

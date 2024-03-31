@@ -38,7 +38,7 @@ export default async function EventArticleWrapper({
         </FadeIn>
 
         <FadeIn>
-          <MDXComponents.wrapper className="mt-24 text-neutral-950 sm:mt-32 lg:mt-40">
+          <MDXComponents.wrapper className="mt-24 text-center text-neutral-950 sm:mt-32 lg:mt-40">
             {children}
           </MDXComponents.wrapper>
         </FadeIn>

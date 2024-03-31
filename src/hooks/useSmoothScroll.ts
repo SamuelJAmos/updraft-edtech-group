@@ -19,7 +19,7 @@ export const useSmoothScroll = () => {
   }, [])
 
   const scrollTo = (id: string) => {
-    smoothScroll(`#${id}`, 0)
+    smoothScroll(`#${id}`, 50)
   }
 
   return { scrollTo }

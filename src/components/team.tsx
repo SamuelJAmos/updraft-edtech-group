@@ -7,38 +7,38 @@ import { teamMembers } from '@/data/teamMembers'
 export default function Team() {
   return (
     <>
-      <Container as="section" id="team" className="py-24 sm:py-32">
+      <Container as="section" id="team" className="py-12 sm:py-24">
         <FadeIn>
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className="mx-auto max-w-2xl pt-3 lg:mx-0">
+          <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
+            <div className="mx-auto max-w-2xl">
               <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
                 Our team
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-4 text-lg leading-8 text-gray-600">
                 We’re a dynamic group of individuals who are passionate about what
                 we do and dedicated to delivering the best results for our clients.
               </p>
             </div>
             <ul
               role="list"
-              className="mx-auto mt-20 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3"
+              className="mx-auto mt-20 grid max-w-2xl grid-cols-1 gap-6 sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-3 lg:gap-8"
             >
               {teamMembers.map((member) => (
-                <li key={member.name}>
+                <li key={member.name} className="rounded-2xl bg-slate-300 px-8 py-10">
                   <Link href={`/${member.slug}`}>
                     <Image
-                      className="aspect-[3/2] w-full rounded-2xl object-cover"
+                      className="mx-auto h-48 w-48 rounded-full md:h-56 md:w-56"
                       width={400}
                       height={400}
                       src={member.image}
                       alt={member.imageAlt}
                     />
-                    <h3 className="mt-6 text-lg font-semibold leading-8 tracking-tight text-gray-900">
+                    <h3 className="mt-6 text-base font-semibold leading-7 tracking-tight text-gray-900">
                       {member.name}
                     </h3>
+                    <p className="text-sm leading-6 text-gray-600">{member.role}</p>
                   </Link>
-                  <p className="text-base leading-7 text-gray-600">{member.role}</p>
-                  <ul role="list" className="mt-6 flex gap-x-6">
+                  <ul role="list" className="mt-6 flex justify-center gap-x-6">
                     <li>
                       <a
                         href={member.linkedinUrl}

@@ -4,13 +4,13 @@ import { FadeIn } from "./fadeIn";
 export default function Contact() {
   return (
     <>
-      <Container as="section" id="contact-us" className="py-24 sm:py-32">
+      <Container as="section" id="contact-us" className="py-12 sm:py-24">
         <FadeIn>
-          <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
             <div className="mx-auto max-w-2xl space-y-16 divide-y divide-gray-100 lg:mx-0 lg:max-w-none">
-              <div className="grid grid-cols-1 gap-x-8 gap-y-10 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-x-8 gap-y-10">
                 <div>
-                  <h2 className="text-3xl font-bold tracking-tight text-gray-900">
+                  <h2 className="text-3xl font-bold tracking-tight sm:text-4xl text-gray-900">
                     Get in touch
                   </h2>
                   <p className="mt-4 leading-7 text-gray-600">

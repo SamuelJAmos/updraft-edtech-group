@@ -48,10 +48,10 @@ const features = [
 export default function Services() {
   return (
     <>
-      <Container as="section" id="services">
+      <Container as="section" id="services" className="py-12 sm:py-24">
         <FadeIn>
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
-            <div className=" px-6 py-24 sm:py-32 lg:px-8">
+            <div className=" px-6 lg:px-8">
               <div id="services" className="mx-auto max-w-2xl text-center">
                 <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
                   Services
