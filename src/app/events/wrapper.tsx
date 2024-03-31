@@ -1,4 +1,3 @@
-// import { ContactSection } from '@/components/ContactSection'
 import { Container } from '@/components/container'
 import { FadeIn } from '@/components/fadeIn'
 import { MDXComponents } from '@/components/MDXComponents'
@@ -52,8 +51,6 @@ export default async function EventArticleWrapper({
           pages={moreArticles}
         />
       )}
-
-      {/* <ContactSection /> */}
     </>
   )
 }

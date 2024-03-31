@@ -7,6 +7,8 @@ function getMemberBySlug(slug: string): TeamMember | undefined {
   return teamMembers.find((member) => member.slug === slug);
 }
 
+// check pattern of other metadata uses and change accordingly... ex. events page
+
 type Props = {
   params: { slug: string };
 };
@@ -40,7 +42,6 @@ export default function Page({ params }: Props) {
       <h1>{member.name}</h1>
       <Image src={member.image} alt={member.imageAlt} width={400} height={400} />
       <p>{member.role}</p>
-      <p>{member.bio}</p>
       {/* Add more details about the team member */}
     </article>
   );
