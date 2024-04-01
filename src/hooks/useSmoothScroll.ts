@@ -20,6 +20,7 @@ export const useSmoothScroll = () => {
 
   const scrollTo = (id: string) => {
     smoothScroll(`#${id}`, 50)
+    window.history.replaceState(null, '', '/')
   }
 
   return { scrollTo }

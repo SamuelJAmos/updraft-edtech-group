@@ -13,7 +13,7 @@ import {
   dustyMooreImg,
   jeffPattersonImg,
   benPowellImg,
-} from '@/data/teamMemberImages'
+} from '@/data/team/teamMemberImages'
 
 import {
   berjAikianBio,
@@ -28,7 +28,7 @@ import {
   dustyMooreBio,
   jeffPattersonBio,
   benPowellBio
-} from '@/data/teamMemberBios'
+} from '@/data/team/teamMemberBios'
 
 export const teamMembers: TeamMember[] = [
   {
