@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import { TeamMember } from '@/types/TeamMember';
-import { teamMembers } from '@/data/teamMembers';
+import { teamMembers } from '@/data/team/teamMembers';
 
 function getMemberBySlug(slug: string): TeamMember | undefined {
   return teamMembers.find((member) => member.slug === slug);
