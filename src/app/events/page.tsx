@@ -1,5 +1,5 @@
 import { type Metadata } from 'next'
-// import Link from 'next/link'
+import Link from 'next/link'
 import { Button } from '@/components/button'
 import { FadeIn } from '@/components/fadeIn'
 
@@ -13,19 +13,17 @@ export const metadata: Metadata = {
 const events = [
   {
     id: 1,
-    title: 'Boost your conversion rate',
-    href: '#',
-    description:
-      'Illo sint voluptas. Error voluptates culpa eligendi. Hic vel totam vitae illo. Non aliquid explicabo necessitatibus unde. Sed exercitationem placeat consectetur nulla deserunt vel iusto corrupti dicta laboris incididunt.',
-    date: 'Mar 16, 2020',
-    datetime: '2020-03-16',
+    title: 'Cosn',
+    href: 'https://www.cosn.org',
+    description: 'Cosn is a conference for all things tech. Come join us! - PLACEHOLDER DESCRIPTION!',
+    date: 'Apr 8 - 10, 2024',
+    datetime: '2024-04-08',
   },
   {
     id: 2,
-    title: 'Boost your conversion rate',
+    title: 'Example Event',
     href: '#',
-    description:
-      'Illo sint voluptas. Error voluptates culpa eligendi. Hic vel totam vitae illo. Non aliquid explicabo necessitatibus unde. Sed exercitationem placeat consectetur nulla deserunt vel iusto corrupti dicta laboris incididunt.',
+    description: 'This is an example event!',
     date: 'Mar 18, 2020',
     datetime: '2020-03-16',
   },
@@ -34,7 +32,7 @@ const events = [
 
 // Will need to spilce data so the most recent json addition (higer id) is first
 
-export default function Example() {
+export default function Events() {
   return (
     <section className="bg-white py-24 sm:py-32">
       <FadeIn>
@@ -54,20 +52,22 @@ export default function Example() {
                   </div>
                   <div className="group relative">
                     <h3 className="mt-3 text-lg font-semibold leading-6 text-gray-900 group-hover:text-gray-600">
-                      <a href={event.href}>
+                      <Link href={event.href} target="_blank" rel="noopener noreferrer">
                         <span className="absolute inset-0" />
                         {event.title}
-                      </a>
+                      </Link>
                     </h3>
                     <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-600">{event.description}</p>
-                    <Button
-                      href={event.href}
-                      aria-label={`Read more: ${event.title}`}
-                      className="mt-8"
-                    >
-                      Read more
-                    </Button>
                   </div>
+                  <Button
+                    href={event.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Read more: ${event.title}`}
+                    className="mt-8"
+                  >
+                    Read more
+                  </Button>
                 </article>
               ))}
             </div>
