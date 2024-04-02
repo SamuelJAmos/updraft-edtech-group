@@ -46,7 +46,7 @@ const features = [
 
 export default function Services() {
   return (
-    <section id="services" className="py-12 sm:py-24">
+    <section id="services" className="py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className=" px-6 lg:px-8">
@@ -61,7 +61,7 @@ export default function Services() {
               </p>
             </div>
           </div>
-          <div className="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+          <div className="mx-auto mt-6 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
             <dl className="col-span-2 grid grid-cols-1 gap-x-8 gap-y-10 text-base leading-7 text-gray-600 sm:grid-cols-2 lg:gap-y-16">
               {features.map((feature) => (
                 <div key={feature.name} className="relative pl-9">

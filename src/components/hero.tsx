@@ -1,4 +1,3 @@
-import { Container } from "./container";
 import { FadeIn } from "./fadeIn";
 
 export default function Hero() {
