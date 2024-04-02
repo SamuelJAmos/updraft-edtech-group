@@ -2,6 +2,7 @@ import { type Metadata } from 'next'
 import Link from 'next/link'
 import { Button } from '@/components/button'
 import { FadeIn } from '@/components/fadeIn'
+import { events } from '@/data/events/events'
 
 export const metadata: Metadata = {
   title: 'Events',
@@ -10,27 +11,7 @@ export const metadata: Metadata = {
   // Change this!
 }
 
-const events = [
-  {
-    id: 1,
-    title: 'Cosn',
-    href: 'https://www.cosn.org',
-    description: 'Cosn is a conference for all things tech. Come join us! - PLACEHOLDER DESCRIPTION!',
-    date: 'Apr 8 - 10, 2024',
-    datetime: '2024-04-08',
-  },
-  {
-    id: 2,
-    title: 'Example Event',
-    href: '#',
-    description: 'This is an example event!',
-    date: 'Mar 18, 2020',
-    datetime: '2020-03-16',
-  },
-  // More posts...
-]
 
-// Will need to spilce data so the most recent json addition (higer id) is first
 
 export default function Events() {
   return (
@@ -38,9 +19,9 @@ export default function Events() {
       <FadeIn>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">From the blog</h2>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Events</h2>
             <p className="mt-2 text-lg leading-8 text-gray-600">
-              Learn how to grow your business with our expert advice.
+              See what events the Updraft Edtech team will be at!
             </p>
             <div className="mt-10 space-y-16 border-t border-gray-200 pt-10 sm:mt-16 sm:pt-16">
               {events.map((event) => (

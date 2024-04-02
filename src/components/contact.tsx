@@ -2,7 +2,7 @@ import { FadeIn } from "./fadeIn";
 
 export default function Contact() {
   return (
-    <section id="contact-us" className="py-12 sm:py-24">
+    <section id="contact-us" className="py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
           <div className="mx-auto max-w-2xl space-y-16 divide-y divide-gray-100 lg:mx-0 lg:max-w-none">

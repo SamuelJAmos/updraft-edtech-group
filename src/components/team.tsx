@@ -5,14 +5,14 @@ import { teamMembers } from '@/data/team/teamMembers'
 
 export default function Team() {
   return (
-    <section id="team" className="py-12 sm:py-24">
+    <section id="team" className="py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
           <div className="mx-auto max-w-2xl">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+            <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
               Our team
             </h2>
-            <p className="mt-4 text-lg leading-8 text-gray-600">
+            <p className="mt-4 text-xl leading-8 text-gray-600">
               We’re a dynamic group of individuals who are passionate about what
               we do and dedicated to delivering the best results for our clients.
             </p>
@@ -31,10 +31,10 @@ export default function Team() {
                     src={member.image}
                     alt={member.imageAlt}
                   />
-                  <h3 className="mt-6 text-base font-semibold leading-7 tracking-tight text-gray-900">
+                  <h3 className="mt-6 text-lg font-semibold leading-7 tracking-tight text-gray-900">
                     {member.name}
                   </h3>
-                  <p className="text-sm leading-6 text-gray-600">{member.role}</p>
+                  <p className="text-base leading-6 text-gray-600">{member.role}</p>
                 </Link>
                 <ul role="list" className="mt-6 flex justify-center gap-x-6">
                   <li>
