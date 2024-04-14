@@ -5,12 +5,11 @@ import { JSX, SVGProps } from 'react'
 
 const navigation = {
   main: [
-    { name: 'About', href: '#' },
-    { name: 'Blog', href: '#' },
-    { name: 'Jobs', href: '#' },
-    { name: 'Press', href: '#' },
-    { name: 'Accessibility', href: '#' },
-    { name: 'Partners', href: '#' },
+    { name: 'About Us', href: '/#about-us' },
+    { name: 'Team', href: '/#team' },
+    { name: 'Services', href: '/#services' },
+    { name: 'Contact', href: '/contact' },
+    { name: 'Events', href: '/events' }
   ],
   social: [
     {
