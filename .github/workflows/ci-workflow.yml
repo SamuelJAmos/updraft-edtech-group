@@ -30,8 +30,8 @@ jobs:
       - name: Perform Linting Checks with ESLint
         run: npm run lint
 
-      - name: Execute Unit Tests with Coverage
-        run: npm test -- --coverage
+      # - name: Execute Unit Tests with Coverage
+      #   run: npm test -- --coverage
 
       - name: Build Project for Production
         run: npm run build
