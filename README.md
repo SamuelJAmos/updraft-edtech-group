@@ -41,3 +41,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 ## Helpful Inspiration
 
 - [Dev Environments](https://blog.pipeops.io/deployment-environments-everything-you-need-to-know-as-a-devops-engineer/) - Helpful context for DevOps. Low and slow!
+
+Snapshot testing
