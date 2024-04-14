@@ -96,7 +96,7 @@ export default function Footer() {
             </div>
           ))}
         </nav>
-        <div className="mt-10 flex justify-center space-x-10">
+        {/* <div className="mt-10 flex justify-center space-x-10">
           {navigation.social.map((item) => (
             <Link
               key={item.name}
@@ -107,7 +107,7 @@ export default function Footer() {
               <item.icon className="h-6 w-6" aria-hidden="true" />
             </Link>
           ))}
-        </div>
+        </div> */}
         <p className="mt-10 text-center text-xs leading-5 text-gray-500">
           &copy; 2024 Updraft EdTech Group LLC. All rights reserved.
         </p>
