@@ -6,7 +6,15 @@ const config: Config = {
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
     './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
-  theme: {},
+  theme: {
+    extend: {
+      colors: {
+        logoBlue: {
+          400: '#7096D1'
+        }
+      }
+    }
+  },
   plugins: [],
 }
 export default config

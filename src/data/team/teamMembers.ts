@@ -38,7 +38,7 @@ export const teamMembers: TeamMember[] = [
     image: berjAikianImg,
     imageAlt: 'Berj Akian',
     slug: 'Berj-Akian',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/berjakian/',
   },
   {
     name: 'Chuck Amos',
@@ -47,7 +47,7 @@ export const teamMembers: TeamMember[] = [
     image: chuckAmosImg,
     imageAlt: 'Chuck Amos',
     slug: 'Chuck-Amos',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/chuck-a-49b348/',
   },
   {
     name: 'Scott Anderson',
@@ -56,7 +56,7 @@ export const teamMembers: TeamMember[] = [
     image: scottAndersonImg,
     imageAlt: 'Scott Anderson',
     slug: 'Scott-Anderson',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/scott-anderson-2947436/',
   },
   {
     name: 'Todd Brekhus',
@@ -65,7 +65,7 @@ export const teamMembers: TeamMember[] = [
     image: toddBrekhusImg,
     imageAlt: 'Todd Brekhus',
     slug: 'Todd-Brekhus',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/brekhus/',
   },
   {
     name: 'Deb DeVries',
@@ -74,7 +74,7 @@ export const teamMembers: TeamMember[] = [
     image: debDevriesImg,
     imageAlt: 'Deb DeVries',
     slug: 'Deb-DeVries',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/deb-devries-426b035/',
   },
   {
     name: 'Kathy Hurley',
@@ -83,7 +83,7 @@ export const teamMembers: TeamMember[] = [
     image: kathyHurleyImg,
     imageAlt: 'Kathy Hurley',
     slug: 'Kathy-Hurley',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/kathymhurley/',
   },
   {
     name: 'Chad Johnson',
@@ -92,7 +92,7 @@ export const teamMembers: TeamMember[] = [
     image: chadJohnsonImg,
     imageAlt: 'Chad Johnson',
     slug: 'Chad-Johnson',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/chad-johnson-34a3171/',
   },
   {
     name: 'Lil Kellogg',
@@ -101,7 +101,7 @@ export const teamMembers: TeamMember[] = [
     image: lilKelloggImg,
     imageAlt: 'Lil Kellogg',
     slug: 'Lil-Kellogg',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/lillian-kellogg-061bba1/',
   },
   {
     name: 'Scott Kinney',
@@ -110,7 +110,7 @@ export const teamMembers: TeamMember[] = [
     image: scottKinneyImg,
     imageAlt: 'Scott Kinney',
     slug: 'Scott-Kinney',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/scott-kinney-2587053/',
   },
   {
     name: 'Dusty Moore',
@@ -119,7 +119,7 @@ export const teamMembers: TeamMember[] = [
     image: dustyMooreImg,
     imageAlt: 'Dusty Moore',
     slug: 'Dusty-Moore',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/dusty-moore-54197915/',
   },
   {
     name: 'Jeff Patterson',
@@ -128,7 +128,7 @@ export const teamMembers: TeamMember[] = [
     image: jeffPattersonImg,
     imageAlt: 'Jeff Patterson',
     slug: 'Jeff-Patterson',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/jeffhpatterson/',
   },
   {
     name: 'Ben Powell',
@@ -137,6 +137,6 @@ export const teamMembers: TeamMember[] = [
     image: benPowellImg,
     imageAlt: 'Ben Powell',
     slug: 'Ben-Powell',
-    linkedinUrl: '#',
+    linkedinUrl: 'https://www.linkedin.com/in/ben-powell/',
   },
 ]
