@@ -45,7 +45,7 @@ export default function Team() {
                     >
                       <span className="sr-only">LinkedIn</span>
                       <svg
-                        className="h-5 w-5"
+                        className="h-6 w-6"
                         aria-hidden="true"
                         fill="currentColor"
                         viewBox="0 0 20 20"
