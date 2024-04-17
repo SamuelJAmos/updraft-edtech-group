@@ -38,9 +38,10 @@ export default function Team() {
                 </Link>
                 <ul role="list" className="mt-6 flex justify-center gap-x-6">
                   <li>
-                    <a
+                    <Link
                       href={member.linkedinUrl}
                       className="text-gray-400 hover:text-gray-500"
+                      target="_blank" rel="noopener noreferrer"
                     >
                       <span className="sr-only">LinkedIn</span>
                       <svg
@@ -55,7 +56,7 @@ export default function Team() {
                           clipRule="evenodd"
                         />
                       </svg>
-                    </a>
+                    </Link>
                   </li>
                 </ul>
               </li>
