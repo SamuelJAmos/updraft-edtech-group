@@ -1,5 +1,3 @@
-'use client'
-
 import Hero from '@/components/hero'
 import Team from '@/components/team'
 import Services from '@/components/services'
