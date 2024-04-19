@@ -1,6 +1,5 @@
 import { type Metadata } from 'next'
 import Link from 'next/link'
-import { Suspense } from 'react'
 import { Button } from '@/components/button'
 import { FadeIn } from '@/components/fadeIn'
 import { events } from '@/data/events/events'
@@ -17,7 +16,6 @@ export const metadata: Metadata = {
 export default function Events() {
   return (
     <section className="bg-blue-300 dark:bg-blue-950 py-24 sm:py-32">
-      <Suspense fallback={<p>Loading...</p>}>
         <FadeIn>
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl">
@@ -57,7 +55,6 @@ export default function Events() {
             </div>
           </div>
         </FadeIn>
-      </Suspense>
     </section>
   )
 }
