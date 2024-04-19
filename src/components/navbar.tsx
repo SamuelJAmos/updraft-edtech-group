@@ -23,10 +23,10 @@ export default function Navbar() {
   const { scrollTo } = useSmoothScroll()
 
   const handleLinkClick = (href: string) => {
+    const id = href.slice(2)
     if (pathname !== '/') {
-      router.push(href)
+      router.push(`/?hash=${id}`)
     } else {
-      const id = href.slice(2)
       scrollTo(id)
     }
   }
@@ -60,6 +60,14 @@ export default function Navbar() {
         </div>
         <div className="hidden lg:flex lg:gap-x-12">
           {navigation.map((item) => (
+            // <Link
+            //   key={item.name}
+            //   href={item.href}
+            //   scroll={false}
+            //   className="text-sm font-semibold leading-6 text-gray-900"
+            // >
+            //   {item.name}
+            // </Link>
             <Link
               key={item.name}
               href={item.href}
