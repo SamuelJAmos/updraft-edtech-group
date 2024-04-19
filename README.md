@@ -43,3 +43,13 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/deploym
 - [Dev Environments](https://blog.pipeops.io/deployment-environments-everything-you-need-to-know-as-a-devops-engineer/) - Helpful context for DevOps. Low and slow!
 
 Snapshot testing
+
+## Next Steps (context for what I need to do!)
+
+- [ ] Scolling - Fixed, BUT should I fix how the page scrolls when on /events -> /#SECTION? Get opinions... Does it matter, do we like the direction?
+
+- [ ] Images - Look into bio images and resize them or reformat them... (look into image optimization)
+
+- [ ] Design - Look into color scheme, look into overall website UX/UI design. (look into design)
+
+- [ ] Font sizes - Should the font size get smaller as it goes down (Hero text is biggest text, team, services, and contact is all equal size?)
