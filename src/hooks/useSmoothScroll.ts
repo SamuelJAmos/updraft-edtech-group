@@ -1,26 +1,21 @@
 import { useEffect } from 'react'
+import { usePathname, useSearchParams } from 'next/navigation'
 import { smoothScroll } from '@/lib/smoothScroll'
 
 export const useSmoothScroll = () => {
+  const pathname = usePathname()
+  const searchParams = useSearchParams()
+
   useEffect(() => {
-    const handleHashChange = () => {
-      const { hash } = window.location
-      if (hash) {
-        smoothScroll(hash, 0)
-      }
+    const hash = searchParams.get('hash')
+    if (hash) {
+      smoothScroll(`#${hash}`, 100) // Adjust the offset value as needed
+      history.replaceState(null, '', '/')
     }
-
-    handleHashChange() // Trigger smooth scroll on initial load
-    window.addEventListener('hashchange', handleHashChange) // Trigger smooth scroll on hash change
-
-    return () => {
-      window.removeEventListener('hashchange', handleHashChange)
-    }
-  }, [])
+  }, [pathname, searchParams])
 
   const scrollTo = (id: string) => {
-    smoothScroll(`#${id}`, 50)
-    window.history.replaceState(null, '', '/')
+    smoothScroll(`#${id}`, 100) // Adjust the offset value as needed
   }
 
   return { scrollTo }
