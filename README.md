@@ -53,3 +53,7 @@ Snapshot testing
 - [ ] Design - Look into color scheme, look into overall website UX/UI design. (look into design)
 
 - [ ] Font sizes - Should the font size get smaller as it goes down (Hero text is biggest text, team, services, and contact is all equal size?)
+
+SAFARI WEB BROWSER BUG - LOGO IS NOT SHOWING UP WITH A POINTER after logo is clicked...
+
+need to check into nextjs logs and how to use "useSearchParams" properly! REMOVE BUILD ERRORS/WARNINGS!

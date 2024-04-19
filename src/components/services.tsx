@@ -51,7 +51,7 @@ export default function Services() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className=" px-6 lg:px-8">
             <div id="services" className="mx-auto max-w-2xl text-center">
-              <h2 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl">
                 Services
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600">
