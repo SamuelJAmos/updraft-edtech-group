@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
+import { Suspense } from 'react';
 import { TeamMember } from '@/types/TeamMember';
 import { teamMembers } from '@/data/team/teamMembers';
 
@@ -40,16 +41,18 @@ export default function Page({ params }: Props) {
   }
 
   return (
-    <article className="bg-white flex justify-center">
-      {/* Display the bio image with a full size it needs to be huge and readable */}
-      {/* Maybe not as big as it is or was... Discuss the blurriness of it... */}
-      {/* Convert to a high res file type? */}
-      <Image
-        src={member.bio}
-        alt={member.imageAlt}
-        width={800}
-        height={800}
-      />
+    <article className="bg-blue-300 dark:bg-blue-950 flex justify-center">
+      <Suspense fallback={<p>Loading...</p>}>
+        {/* Display the bio image with a full size it needs to be huge and readable */}
+        {/* Maybe not as big as it is or was... Discuss the blurriness of it... */}
+        {/* Convert to a high res file type? */}
+        <Image
+          src={member.bio}
+          alt={member.imageAlt}
+          width={800}
+          height={800}
+        />
+      </Suspense>
     </article>
   );
 }
