@@ -3,7 +3,6 @@ import Link from 'next/link'
 import { Button } from '@/components/button'
 import { FadeIn } from '@/components/fadeIn'
 import { events } from '@/data/events/events'
-import SuspenseLayout from "@/components/suspenseLayout"
 
 export const metadata: Metadata = {
   title: 'Events',
@@ -17,7 +16,6 @@ export const metadata: Metadata = {
 export default function Events() {
   return (
     <section className="bg-blue-300 dark:bg-blue-950 py-24 sm:py-32">
-      <SuspenseLayout />
       <FadeIn>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mx-auto max-w-2xl">

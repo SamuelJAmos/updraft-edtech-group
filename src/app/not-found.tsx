@@ -1,12 +1,9 @@
 import Link from 'next/link'
 import { FadeIn } from '@/components/fadeIn'
-import SuspenseLayout from "@/components/suspenseLayout"
-
 
 export default function NotFound() {
   return (
     <main className="flex h-full items-center pt-24 sm:pt-32 lg:pt-40">
-      <SuspenseLayout />
       <FadeIn className="flex max-w-xl flex-col items-center text-center">
         <p className="font-display text-4xl font-semibold text-neutral-950 sm:text-5xl">
           404

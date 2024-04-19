@@ -2,7 +2,6 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import { TeamMember } from '@/types/TeamMember';
 import { teamMembers } from '@/data/team/teamMembers';
-import SuspenseLayout from "@/components/suspenseLayout";
 
 function getMemberBySlug(slug: string): TeamMember | undefined {
   return teamMembers.find((member) => member.slug === slug);
@@ -42,7 +41,6 @@ export default function Page({ params }: Props) {
 
   return (
     <article className="bg-blue-300 dark:bg-blue-950 flex justify-center">
-      <SuspenseLayout />
       {/* Display the bio image with a full size it needs to be huge and readable */}
       {/* Maybe not as big as it is or was... Discuss the blurriness of it... */}
       {/* Convert to a high res file type? */}
