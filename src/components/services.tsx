@@ -51,10 +51,10 @@ export default function Services() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className=" px-6 lg:px-8">
             <div id="services" className="mx-auto max-w-2xl text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-5xl">
+              <h2 className="text-3xl font-bold tracking-tight text-blue-900 dark:text-blue-400 sm:text-5xl">
                 Services
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
                 Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui
                 lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat
                 fugiat aliqua.
@@ -62,10 +62,10 @@ export default function Services() {
             </div>
           </div>
           <div className="mx-auto mt-6 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
-            <dl className="col-span-2 grid grid-cols-1 gap-x-8 gap-y-10 text-base leading-7 text-gray-600 sm:grid-cols-2 lg:gap-y-16">
+            <dl className="col-span-2 grid grid-cols-1 gap-x-8 gap-y-10 text-base leading-7 text-gray-600 dark:text-blue-200 sm:grid-cols-2 lg:gap-y-16">
               {features.map((feature) => (
                 <div key={feature.name} className="relative pl-9">
-                  <dt className="font-semibold text-gray-900">
+                  <dt className="font-semibold text-blue-900 dark:text-blue-400">
                     <CheckIcon
                       className="absolute left-0 top-1 h-5 w-5 text-logoBlue-400"
                       aria-hidden="true"
