@@ -40,7 +40,7 @@ export default function Events() {
                     </h3>
                     <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-600 dark:text-blue-200">{event.description}</p>
                   </div>
-                  {/* <Button
+                  <Button
                     href={event.href}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -48,7 +48,7 @@ export default function Events() {
                     className="mt-8"
                   >
                     Read more
-                  </Button> */}
+                  </Button>
                 </article>
               ))}
             </div>
