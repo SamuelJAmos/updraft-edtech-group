@@ -8,10 +8,10 @@ export default function Contact() {
           <div className="mx-auto max-w-2xl space-y-16 divide-y divide-gray-100 lg:mx-0 lg:max-w-none">
             <div className="grid grid-cols-1 gap-x-8 gap-y-10">
               <div>
-                <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-gray-900">
+                <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-blue-900 dark:text-blue-400">
                   Get in touch
                 </h2>
-                <p className="mt-4 leading-7 text-gray-600">
+                <p className="mt-4 leading-7 text-gray-600 dark:text-blue-200">
                   Quam nunc nunc eu sed. Sed rhoncus quis ultricies ac
                   pellentesque.
                 </p>

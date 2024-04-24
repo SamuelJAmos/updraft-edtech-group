@@ -7,10 +7,10 @@ export default function Hero() {
         <div className="relative isolate px-6 lg:px-8">
           <div className="mx-auto max-w-2xl py-24 sm:py-32 lg:py-56">
             <div className="text-center">
-              <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">
+              <h1 className="text-4xl font-bold tracking-tight text-blue-900 dark:text-blue-400 sm:text-6xl">
                 About Updraft Education Group
               </h1>
-              <p className="mt-6 text-lg leading-8 text-gray-600">
+              <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
                 The Updraft Edtech Group was formed with the mission of providing
                 financial and intellectual capital to promising companies in the
                 education and EdTech communities. We chose the name Updraft as we

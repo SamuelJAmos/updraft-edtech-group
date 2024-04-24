@@ -60,14 +60,6 @@ export default function Navbar() {
         </div>
         <div className="hidden lg:flex lg:gap-x-12">
           {navigation.map((item) => (
-            // <Link
-            //   key={item.name}
-            //   href={item.href}
-            //   scroll={false}
-            //   className="text-sm font-semibold leading-6 text-gray-900"
-            // >
-            //   {item.name}
-            // </Link>
             <Link
               key={item.name}
               href={item.href}
@@ -124,6 +116,11 @@ export default function Navbar() {
                     key={item.name}
                     href={item.href}
                     className="-mx-3 block rounded-lg px-3 py-2 text-base font-semibold leading-7 text-gray-900 hover:bg-gray-50"
+                    onClick={(e) => {
+                      e.preventDefault()
+                      handleLinkClick(item.href)
+                      setMobileMenuOpen(false)
+                    }}
                   >
                     {item.name}
                   </Link>
@@ -133,6 +130,7 @@ export default function Navbar() {
                 <Link
                   href="/events"
                   className="-mx-3 block rounded-lg px-3 py-2.5 text-base font-semibold leading-7 text-gray-900 hover:bg-gray-50"
+                  onClick={() => setMobileMenuOpen(false)}
                 >
                   Events
                 </Link>
