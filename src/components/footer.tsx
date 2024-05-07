@@ -111,14 +111,6 @@ export default function Footer() {
               </Link>
             </div>
           ))}
-          <div>
-            <Link
-              className="text-sm leading-6 text-gray-600 hover:text-gray-900"
-              href="/events"
-            >
-              Events
-            </Link>
-          </div>
         </nav>
         {/* <div className="mt-10 flex justify-center space-x-10">
           {navigation.social.map((item) => (
