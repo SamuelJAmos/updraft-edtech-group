@@ -9,15 +9,15 @@ export default function Contact() {
             <div className="grid grid-cols-1 gap-x-8 gap-y-10">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-blue-900 dark:text-blue-400">
-                  Get in touch
+                  Contact
                 </h2>
                 <p className="mt-4 leading-7 text-gray-600 dark:text-blue-200">
                   Quam nunc nunc eu sed. Sed rhoncus quis ultricies ac
                   pellentesque.
                 </p>
               </div>
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:col-span-2 lg:gap-8">
-                <div className="rounded-2xl bg-gray-50 p-10">
+              <div className="flex justify-center ">
+                <div className="rounded-2xl bg-gray-50 p-10 px-20">
                   <h3 className="text-base font-semibold leading-7 text-gray-900">
                     Inquire more
                   </h3>
@@ -30,24 +30,6 @@ export default function Contact() {
                           href="mailto:collaborate@example.com"
                         >
                           inquire@updraftExample.com
-                        </a>
-                      </dd>
-                    </div>
-                  </dl>
-                </div>
-                <div className="rounded-2xl bg-gray-50 p-10">
-                  <h3 className="text-base font-semibold leading-7 text-gray-900">
-                    Get support
-                  </h3>
-                  <dl className="mt-3 space-y-1 text-sm leading-6 text-gray-600">
-                    <div>
-                      <dt className="sr-only">Get support</dt>
-                      <dd>
-                        <a
-                          className="font-semibold text-indigo-600"
-                          href="mailto:hello@example.com"
-                        >
-                          support@updraftExample.com
                         </a>
                       </dd>
                     </div>
