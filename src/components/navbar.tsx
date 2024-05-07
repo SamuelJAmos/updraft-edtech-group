@@ -38,7 +38,9 @@ export default function Navbar() {
         aria-label="Global"
       >
         <div className="flex lg:flex-1">
-          <Link href="/" className="-m-1.5 p-1.5">
+          
+        </div>
+        <Link href="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Your Company</span>
             <Image
               className="h-11 w-auto"
@@ -46,8 +48,6 @@ export default function Navbar() {
               alt="Updraft Education Group"
             />
           </Link>
-        </div>
-
         <div className="flex lg:hidden">
           <button
             type="button"
@@ -58,28 +58,30 @@ export default function Navbar() {
             <Bars3Icon className="h-6 w-6" aria-hidden="true" />
           </button>
         </div>
-        <div className="hidden lg:flex lg:gap-x-12">
-          {navigation.map((item) => (
-            <Link
-              key={item.name}
-              href={item.href}
-              className="text-sm font-semibold leading-6 text-gray-900"
-              onClick={(e) => {
-                e.preventDefault()
-                handleLinkClick(item.href)
-              }}
-            >
-              {item.name}
-            </Link>
-          ))}
-        </div>
+        
+
         <div className="hidden lg:flex lg:flex-1 lg:justify-end">
-          <Link
+          <div className="lg:flex lg:gap-x-12">
+            {navigation.map((item) => (
+              <Link
+                key={item.name}
+                href={item.href}
+                className="text-sm font-semibold leading-6 text-gray-900"
+                onClick={(e) => {
+                  e.preventDefault()
+                  handleLinkClick(item.href)
+                }}
+              >
+                {item.name}
+              </Link>
+            ))}
+          </div>
+          {/* <Link
             href="/events"
             className="text-sm font-semibold leading-6 text-gray-900"
           >
             Events <span aria-hidden="true">&rarr;</span>
-          </Link>
+          </Link> */}
         </div>
       </nav>
       <Dialog
