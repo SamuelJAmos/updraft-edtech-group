@@ -2,7 +2,6 @@
 // SEE IF THE NAVIGATION CAN BE REFACTORED AND PUT INTO A SEPARATE FILE (inside of nav and footer ... consolidate)
 // Mobile view footer looks like shit.
 
-import { JSX, SVGProps } from 'react'
 import Link from 'next/link'
 import { useRouter, usePathname } from 'next/navigation'
 import { useSmoothScroll } from '@/hooks/useSmoothScroll'
@@ -10,7 +9,8 @@ const navigation = {
   main: [
     { name: 'About Us', href: '/#about-us' },
     { name: 'Team', href: '/#team' },
-    { name: 'Services', href: '/#services' },
+    { name: 'Our Value', href: '/#our-value' },
+    { name: 'Strategy', href: '/#strategy' },
     { name: 'Contact', href: '/#contact' },
   ],
   // social: [

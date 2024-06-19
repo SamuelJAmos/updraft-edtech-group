@@ -12,12 +12,12 @@ export default function Contact() {
                   Contact
                 </h2>
                 <p className="mt-4 leading-7 text-gray-600 dark:text-blue-200">
-                  Quam nunc nunc eu sed. Sed rhoncus quis ultricies ac
-                  pellentesque.
+                  Download our flyer here.
                 </p>
               </div>
               <div className="flex justify-center ">
-                <div className="rounded-2xl bg-gray-50 p-10 px-20">
+              <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdCuBcB_9FJZ6D_eNFYhulTcS7JcMSPsilqpyuHplIj2j1ZZQ/viewform?embedded=true" width="640" height="1600" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+                {/* <div className="rounded-2xl bg-gray-50 p-10 px-20">
                   <h3 className="text-base font-semibold leading-7 text-gray-900">
                     Inquire more
                   </h3>
@@ -34,7 +34,7 @@ export default function Contact() {
                       </dd>
                     </div>
                   </dl>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>
