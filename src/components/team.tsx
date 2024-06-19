@@ -8,11 +8,11 @@ export default function Team() {
     <section id="team" className="py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl">
+          <div className="mx-auto max-w-3xl">
             <h2 className="text-3xl font-bold tracking-tight text-blue-900 dark:text-blue-400 sm:text-5xl">
               Our team
             </h2>
-            <p className="mt-4 text-lg leading-8 text-gray-600 dark:text-blue-200">
+            <p className="mt-4 text-xl leading-8 text-gray-600 dark:text-blue-200">
               We’re a dynamic group of individuals who are passionate about what
               we do and dedicated to delivering the best results for our clients.
             </p>

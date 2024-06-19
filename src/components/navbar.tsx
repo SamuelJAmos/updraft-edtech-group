@@ -12,7 +12,8 @@ import { useSmoothScroll } from '@/hooks/useSmoothScroll'
 const navigation = [
   { name: 'About Us', href: '/#about-us' },
   { name: 'Team', href: '/#team' },
-  { name: 'Services', href: '/#services' },
+  { name: 'Our Value', href: '/#our-value' },
+  { name: 'Strategy', href: '/#strategy' },
   { name: 'Contact', href: '/#contact-us' },
 ]
 
