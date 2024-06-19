@@ -1,6 +1,7 @@
 import Hero from '@/components/hero'
 import Team from '@/components/team'
 import Services from '@/components/services'
+import Strategy from "@/components/strategy"
 import Contact from '@/components/contact'
 
 export default function Home() {
@@ -10,6 +11,7 @@ export default function Home() {
       <Hero />
       <Team />
       <Services />
+      <Strategy />
       <Contact />
     </main>
   )

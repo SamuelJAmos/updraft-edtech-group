@@ -1,81 +1,91 @@
-import { CheckIcon } from '@heroicons/react/20/solid'
 import { FadeIn } from "./fadeIn"
 
 const features = [
   {
-    name: 'Invite team members',
-    description:
-      'Rerum repellat labore necessitatibus reprehenderit molestiae praesentium.',
+    name: 'Deep U.S. and global education industry knowledge – over 400 years combined'
   },
   {
-    name: 'List view',
-    description:
-      'Corporis asperiores ea nulla temporibus asperiores non tempore assumenda aut.',
+    name: 'Overall company management with CEO, President, and General Manager experience'
   },
   {
-    name: 'Keyboard shortcuts',
-    description:
-      'In sit qui aliquid deleniti et. Ad nobis sunt omnis. Quo sapiente dicta laboriosam.',
+    name: 'Company financial management with CFO and Financial Analyst experience'
   },
   {
-    name: 'Calendars',
-    description:
-      'Sed rerum sunt dignissimos ullam. Iusto iure occaecati voluptate eligendi fugiat sequi.',
+    name: 'Company operational management with COO and Operations Management experience'
   },
   {
-    name: 'Notifications',
-    description:
-      'Quos inventore harum enim nesciunt. Aut repellat rerum omnis adipisci.',
+    name: 'Product development and technical design expertise'
   },
   {
-    name: 'Boards',
-    description:
-      'Quae sit sunt excepturi fugit veniam voluptatem ipsum commodi.',
+    name: 'Sales leadership and strategy proficiency'
   },
   {
-    name: 'Reporting',
-    description:
-      'Eos laudantium repellat sed architecto earum unde incidunt. Illum sit dolores voluptatem.',
+    name: 'Marketing leadership and strategy proficiency'
   },
   {
-    name: 'Mobile app',
-    description:
-      'Nulla est saepe accusamus nostrum est est. Fugit voluptatum omnis quidem voluptatem.',
+    name: 'Merger & Acquisition and investment experience'
+  },
+  {
+    name: 'Legal and contract evaluation experience'
+  },
+  {
+    name: 'Business plan development and acceleration'
+  },
+  {
+    name: 'Education community and relationship-building expertise'
+  },
+  {
+    name: 'Education association management know-how'
+  },
+  {
+    name: 'Business development and strategic partnerships expertise'
+  },
+  {
+    name: 'Education distribution strategy development'
+  },
+  {
+    name: 'Government relations proficiency'
+  },
+  {
+    name: 'Market and product research experience'
+  },
+  {
+    name: 'Influential connections within the education and private sector communities'
   },
 ]
 
 export default function Services() {
   return (
-    <section id="services" className="py-6 sm:py-12">
+    <section id="our-value" className="py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className=" px-6 lg:px-8">
-            <div id="services" className="mx-auto max-w-2xl text-center">
-              <h2 className="text-3xl font-bold tracking-tight text-blue-900 dark:text-blue-400 sm:text-5xl">
-                Services
+            <div className="mx-auto max-w-3xl text-center">
+              <h2 className="text-3xl font-bold tracking-widest text-blue-900 dark:text-blue-400 sm:text-5xl">
+                POWERFUL * CONNECTED * EXPERIENCED * SUCCESSFUL * PASSIONATE * KNOWLEDGEABLE
               </h2>
               <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
-                Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui
-                lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat
-                fugiat aliqua.
+                These are the cornerstone characteristics of Updraft EdTech Group. We are a unique investment group that believes the value in working with us extends far beyond the capital we invest. Our intrinsic value lies in the diverse and extensive array of experience and expertise we share with our portfolio clients. No other investment group can match our deep understanding of the market dynamics necessary to build a successful education company. Here is a glimpse of the breadth and depth of skills and knowledge we offer:
               </p>
             </div>
           </div>
-          <div className="mx-auto mt-6 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
-            <dl className="col-span-2 grid grid-cols-1 gap-x-8 gap-y-10 text-base leading-7 text-gray-600 dark:text-blue-200 sm:grid-cols-2 lg:gap-y-16">
+          <div className=" mx-auto mt-6 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+            <dl className="text-center col-span-2 grid grid-cols-1 gap-x-8 gap-y-2 text-base leading-8 text-gray-600 dark:text-blue-200 sm:grid-cols-2 lg:gap-y-2">
               {features.map((feature) => (
-                <div key={feature.name} className="relative pl-9">
+                <div key={feature.name} className="relative">
                   <dt className="font-semibold text-blue-900 dark:text-blue-400">
-                    <CheckIcon
-                      className="absolute left-0 top-1 h-5 w-5 text-logoBlue-400"
-                      aria-hidden="true"
-                    />
                     {feature.name}
                   </dt>
-                  <dd className="mt-2">{feature.description}</dd>
                 </div>
               ))}
             </dl>
+          </div>
+          <div className=" px-6 lg:px-8">
+            <div className="mx-auto max-w-3xl text-center">    
+              <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
+                At Updraft EdTech Group, we are more than investors; we are partners in your journey to success, leveraging our unparalleled expertise to help you navigate, thrive, and grow in the education industry.
+              </p>
+            </div>
           </div>
         </div>
       </FadeIn>

@@ -13,6 +13,7 @@ import {
   dustyMooreImg,
   jeffPattersonImg,
   benPowellImg,
+  brianHealyImg
 } from '@/data/team/teamMemberImages'
 
 import {
@@ -27,7 +28,8 @@ import {
   scottKinneyBio,
   dustyMooreBio,
   jeffPattersonBio,
-  benPowellBio
+  benPowellBio,
+  brianHealyBio
 } from '@/data/team/teamMemberBios'
 
 export const teamMembers: TeamMember[] = [
@@ -75,6 +77,15 @@ export const teamMembers: TeamMember[] = [
     imageAlt: 'Deb DeVries',
     slug: 'Deb-DeVries',
     linkedinUrl: 'https://www.linkedin.com/in/deb-devries-426b035/',
+  },
+  {
+    name: 'Brian Healy',
+    role: 'Founder/CEO, Education Market Experts',
+    bio: brianHealyBio,
+    image: brianHealyImg,
+    imageAlt: 'Brian Healy',
+    slug: 'Brian-Healy',
+    linkedinUrl: 'https://www.linkedin.com/in/brian-healy-36641b5/',
   },
   {
     name: 'Kathy Hurley',
