@@ -9,7 +9,6 @@ import lilKelloggBio from '@/images/team/bios/lkBio.jpg'
 import scottKinneyBio from '@/images/team/bios/skBio.jpg'
 import dustyMooreBio from '@/images/team/bios/dmBio.jpg'
 import jeffPattersonBio from '@/images/team/bios/jpBio.jpg'
-import benPowellBio from '@/images/team/bios/bpBio.jpg'
 import brianHealyBio from '@/images/team/bios/bhBio.jpg'
 
 export {
@@ -24,6 +23,5 @@ export {
     scottKinneyBio,
     dustyMooreBio,
     jeffPattersonBio,
-    benPowellBio,
     brianHealyBio
 }
