@@ -2,16 +2,16 @@ import { FadeIn } from "./fadeIn";
 
 export default function Contact() {
   return (
-    <section id="contact-us" className="py-6 sm:py-12">
+    <section id="contact-us" className="scroll-mt-20 py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl text-center px-6 lg:px-8">
           <div className="mx-auto max-w-2xl space-y-16 divide-y divide-gray-100 lg:mx-0 lg:max-w-none">
             <div className="grid grid-cols-1 gap-x-8 gap-y-10">
               <div>
-                <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-blue-900 dark:text-blue-400">
+                <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-blue-900">
                   Contact
                 </h2>
-                <p className="mt-4 leading-7 text-gray-600 dark:text-blue-200">
+                <p className="mt-4 leading-7 text-gray-600">
                   Download our flyer here.
                 </p>
               </div>

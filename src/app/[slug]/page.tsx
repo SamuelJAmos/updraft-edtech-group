@@ -40,7 +40,7 @@ export default function Page({ params }: Props) {
   }
 
   return (
-    <article className="bg-blue-300 dark:bg-blue-950 flex justify-center">
+    <article className="bg-blue-50 flex justify-center">
       {/* Display the bio image with a full size it needs to be huge and readable */}
       {/* Maybe not as big as it is or was... Discuss the blurriness of it... */}
       {/* Convert to a high res file type? */}

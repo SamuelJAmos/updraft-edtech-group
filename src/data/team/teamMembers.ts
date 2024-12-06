@@ -12,7 +12,6 @@ import {
   scottKinneyImg,
   dustyMooreImg,
   jeffPattersonImg,
-  benPowellImg,
   brianHealyImg
 } from '@/data/team/teamMemberImages'
 
@@ -28,7 +27,6 @@ import {
   scottKinneyBio,
   dustyMooreBio,
   jeffPattersonBio,
-  benPowellBio,
   brianHealyBio
 } from '@/data/team/teamMemberBios'
 
@@ -140,14 +138,5 @@ export const teamMembers: TeamMember[] = [
     imageAlt: 'Jeff Patterson',
     slug: 'Jeff-Patterson',
     linkedinUrl: 'https://www.linkedin.com/in/jeffhpatterson/',
-  },
-  {
-    name: 'Ben Powell',
-    role: 'Managing Director, EdBD Group',
-    bio: benPowellBio,
-    image: benPowellImg,
-    imageAlt: 'Ben Powell',
-    slug: 'Ben-Powell',
-    linkedinUrl: 'https://www.linkedin.com/in/ben-powell/',
   },
 ]
