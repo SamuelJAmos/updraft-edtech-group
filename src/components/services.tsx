@@ -56,24 +56,24 @@ const features = [
 
 export default function Services() {
   return (
-    <section id="our-value" className="py-6 sm:py-12">
+    <section id="our-value" className="scroll-mt-20 py-6 sm:py-12">
       <FadeIn>
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className=" px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">
-              <h2 className="text-3xl font-bold tracking-widest text-blue-900 dark:text-blue-400 sm:text-5xl">
+              <h2 className="text-3xl font-bold tracking-widest text-blue-900 sm:text-5xl">
                 POWERFUL * CONNECTED * EXPERIENCED * SUCCESSFUL * PASSIONATE * KNOWLEDGEABLE
               </h2>
-              <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
+              <p className="mt-6 text-lg leading-8 text-gray-600">
                 These are the cornerstone characteristics of Updraft EdTech Group. We are a unique investment group that believes the value in working with us extends far beyond the capital we invest. Our intrinsic value lies in the diverse and extensive array of experience and expertise we share with our portfolio clients. No other investment group can match our deep understanding of the market dynamics necessary to build a successful education company. Here is a glimpse of the breadth and depth of skills and knowledge we offer:
               </p>
             </div>
           </div>
           <div className=" mx-auto mt-6 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
-            <dl className="text-center col-span-2 grid grid-cols-1 gap-x-8 gap-y-2 text-base leading-8 text-gray-600 dark:text-blue-200 sm:grid-cols-2 lg:gap-y-2">
+            <dl className="text-center col-span-2 grid grid-cols-1 gap-x-8 gap-y-2 text-base leading-8 text-gray-600 sm:grid-cols-2 lg:gap-y-2">
               {features.map((feature) => (
                 <div key={feature.name} className="relative">
-                  <dt className="font-semibold text-blue-900 dark:text-blue-400">
+                  <dt className="font-semibold text-blue-900">
                     {feature.name}
                   </dt>
                 </div>
@@ -82,7 +82,7 @@ export default function Services() {
           </div>
           <div className=" px-6 lg:px-8">
             <div className="mx-auto max-w-3xl text-center">    
-              <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-blue-200">
+              <p className="mt-6 text-lg leading-8 text-gray-600">
                 At Updraft EdTech Group, we are more than investors; we are partners in your journey to success, leveraging our unparalleled expertise to help you navigate, thrive, and grow in the education industry.
               </p>
             </div>
