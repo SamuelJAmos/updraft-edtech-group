@@ -10,6 +10,7 @@ import scottKinneyImg from '@/images/team/headshots/sk-headshot.png'
 import dustyMooreImg from '@/images/team/headshots/dm-headshot.png'
 import jeffPattersonImg from '@/images/team/headshots/jp-headshot.png'
 import brianHealyImg from '@/images/team/headshots/bh-headshot.jpg'
+import danHeiman from '@/images/team/headshots/dh-headshot.jpeg'
 
 export {
   berjAikianImg,
@@ -17,6 +18,7 @@ export {
   scottAndersonImg,
   toddBrekhusImg,
   debDevriesImg,
+  danHeiman,
   kathyHurleyImg,
   chadJohnsonImg,
   lilKelloggImg,

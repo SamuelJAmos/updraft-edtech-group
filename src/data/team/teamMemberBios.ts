@@ -10,18 +10,20 @@ import scottKinneyBio from '@/images/team/bios/skBio.jpg'
 import dustyMooreBio from '@/images/team/bios/dmBio.jpg'
 import jeffPattersonBio from '@/images/team/bios/jpBio.jpg'
 import brianHealyBio from '@/images/team/bios/bhBio.jpg'
+import danHeimanBio from '@/images/team/bios/dhBio.jpg'
 
 export {
-    berjAikianBio,
-    chuckAmosBio,
-    scottAndersonBio,
-    toddBrekhusBio,
-    debDevriesBio,
-    kathyHurleyBio,
-    chadJohnsonBio,
-    lilKelloggBio,
-    scottKinneyBio,
-    dustyMooreBio,
-    jeffPattersonBio,
-    brianHealyBio
+  berjAikianBio,
+  chuckAmosBio,
+  scottAndersonBio,
+  toddBrekhusBio,
+  debDevriesBio,
+  danHeimanBio,
+  kathyHurleyBio,
+  chadJohnsonBio,
+  lilKelloggBio,
+  scottKinneyBio,
+  dustyMooreBio,
+  jeffPattersonBio,
+  brianHealyBio,
 }
