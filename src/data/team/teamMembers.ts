@@ -6,13 +6,14 @@ import {
   scottAndersonImg,
   toddBrekhusImg,
   debDevriesImg,
+  danHeimanImg,
   kathyHurleyImg,
   chadJohnsonImg,
   lilKelloggImg,
   scottKinneyImg,
   dustyMooreImg,
   jeffPattersonImg,
-  brianHealyImg
+  brianHealyImg,
 } from '@/data/team/teamMemberImages'
 
 import {
@@ -21,13 +22,14 @@ import {
   scottAndersonBio,
   toddBrekhusBio,
   debDevriesBio,
+  danHeimanBio,
   kathyHurleyBio,
   chadJohnsonBio,
   lilKelloggBio,
   scottKinneyBio,
   dustyMooreBio,
   jeffPattersonBio,
-  brianHealyBio
+  brianHealyBio,
 } from '@/data/team/teamMemberBios'
 
 export const teamMembers: TeamMember[] = [
@@ -84,6 +86,15 @@ export const teamMembers: TeamMember[] = [
     imageAlt: 'Brian Healy',
     slug: 'Brian-Healy',
     linkedinUrl: 'https://www.linkedin.com/in/brian-healy-36641b5/',
+  },
+  {
+    name: 'Dan Heiman',
+    role: 'Principal – SquaredEdu',
+    bio: danHeimanBio,
+    image: danHeimanImg,
+    imageAlt: 'Dan Heiman',
+    slug: 'Dan-Heiman',
+    linkedinUrl: 'https://www.linkedin.com/in/danheiman/',
   },
   {
     name: 'Kathy Hurley',
