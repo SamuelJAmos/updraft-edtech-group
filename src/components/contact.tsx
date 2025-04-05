@@ -11,9 +11,12 @@ export default function Contact() {
                 <h2 className="text-3xl font-bold tracking-tight sm:text-5xl text-blue-900">
                   Contact
                 </h2>
-                <p className="mt-4 leading-7 text-gray-600">
+                {/* <p className="mt-4 leading-7 text-gray-600">
                   Download our flyer here.
-                </p>
+                </p> */}
+                <a href="/flyer.pdf" download className="mt-4 leading-7 text-gray-600 underline hover:text-gray-800">
+  Download our flyer here.
+</a>
               </div>
               <div className="flex justify-center ">
               <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeiJ7IQ8jcPHGq2wuoS_eYFDavXf4WiluEykNAAGNneaOnKmA/viewform?embedded=true" width="640" height="1600" frameBorder="0" marginHeight={0} marginWidth={0}>Loading…</iframe>
