@@ -18,7 +18,7 @@ export default function Example() {
                                 src={AdaptiveReaderLogo}
                                 width={1470}
                                 height={270}
-                                className="cursor-pointer"
+                                className="rounded-lg border-2 border-sky-400 cursor-pointer"
                             />
                         </Link>
                     </div>
