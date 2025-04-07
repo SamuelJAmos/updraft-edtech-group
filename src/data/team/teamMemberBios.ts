@@ -10,7 +10,7 @@ import scottKinneyBio from '@/images/team/bios/skBio.jpg'
 import dustyMooreBio from '@/images/team/bios/dmBio.jpg'
 import jeffPattersonBio from '@/images/team/bios/jpBio.jpg'
 import brianHealyBio from '@/images/team/bios/bhBio.jpg'
-import danHeimanBio from '@/images/team/bios/dhBio.jpg'
+import dinHeimanBio from '@/images/team/bios/dhBio.jpg'
 
 export {
   berjAikianBio,
@@ -18,7 +18,7 @@ export {
   scottAndersonBio,
   toddBrekhusBio,
   debDevriesBio,
-  danHeimanBio,
+  dinHeimanBio,
   kathyHurleyBio,
   chadJohnsonBio,
   lilKelloggBio,
