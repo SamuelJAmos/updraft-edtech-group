@@ -98,7 +98,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     name: 'Kathy Hurley',
-    role: 'Consultant, !Need company name!',
+    role: 'Consultant',
     bio: kathyHurleyBio,
     image: kathyHurleyImg,
     imageAlt: 'Kathy Hurley',

@@ -1,5 +1,5 @@
 import berjAikianBio from '@/images/team/bios/baBio.jpg'
-import chuckAmosBio from '@/images/team/bios/caBio.jpg'
+import chuckAmosBio from '@/images/team/bios/caBio.png'
 import scottAndersonBio from '@/images/team/bios/saBio.jpg'
 import toddBrekhusBio from '@/images/team/bios/tbBio.jpg'
 import debDevriesBio from '@/images/team/bios/ddBio.jpg'
