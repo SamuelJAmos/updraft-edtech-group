@@ -12,7 +12,6 @@ import {
   lilKelloggImg,
   scottKinneyImg,
   dustyMooreImg,
-  jeffPattersonImg,
   brianHealyImg,
 } from '@/data/team/teamMemberImages'
 
@@ -28,7 +27,6 @@ import {
   lilKelloggBio,
   scottKinneyBio,
   dustyMooreBio,
-  jeffPattersonBio,
   brianHealyBio,
 } from '@/data/team/teamMemberBios'
 
@@ -140,14 +138,5 @@ export const teamMembers: TeamMember[] = [
     imageAlt: 'Dusty Moore',
     slug: 'Dusty-Moore',
     linkedinUrl: 'https://www.linkedin.com/in/dusty-moore-54197915/',
-  },
-  {
-    name: 'Jeff Patterson',
-    role: 'CEO and Founder, Gaggle',
-    bio: jeffPattersonBio,
-    image: jeffPattersonImg,
-    imageAlt: 'Jeff Patterson',
-    slug: 'Jeff-Patterson',
-    linkedinUrl: 'https://www.linkedin.com/in/jeffhpatterson/',
   },
 ]

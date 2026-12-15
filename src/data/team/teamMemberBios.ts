@@ -8,7 +8,6 @@ import chadJohnsonBio from '@/images/team/bios/cjBio.jpg'
 import lilKelloggBio from '@/images/team/bios/lkBio.jpg'
 import scottKinneyBio from '@/images/team/bios/skBio.jpg'
 import dustyMooreBio from '@/images/team/bios/dmBio.jpg'
-import jeffPattersonBio from '@/images/team/bios/jpBio.jpg'
 import brianHealyBio from '@/images/team/bios/bhBio.jpg'
 import dinHeimanBio from '@/images/team/bios/dhBio.jpg'
 
@@ -24,6 +23,5 @@ export {
   lilKelloggBio,
   scottKinneyBio,
   dustyMooreBio,
-  jeffPattersonBio,
   brianHealyBio,
 }

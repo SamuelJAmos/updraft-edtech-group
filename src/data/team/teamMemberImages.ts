@@ -8,7 +8,6 @@ import chadJohnsonImg from '@/images/team/headshots/cj-headshot.jpg'
 import lilKelloggImg from '@/images/team/headshots/lk-headshot.png'
 import scottKinneyImg from '@/images/team/headshots/sk-headshot.png'
 import dustyMooreImg from '@/images/team/headshots/dm-headshot.png'
-import jeffPattersonImg from '@/images/team/headshots/jp-headshot.png'
 import brianHealyImg from '@/images/team/headshots/bh-headshot.jpg'
 import dinHeimanImg from '@/images/team/headshots/dh-headshot.jpeg'
 
@@ -24,6 +23,5 @@ export {
   lilKelloggImg,
   scottKinneyImg,
   dustyMooreImg,
-  jeffPattersonImg,
   brianHealyImg,
 }
