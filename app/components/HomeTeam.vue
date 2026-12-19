@@ -4,15 +4,20 @@ import { teamMembers } from '~/data/team'
 </script>
 
 <template>
-  <BaseSection :id="team.id" :title="team.heading" tone="mist">
+  <BaseSection :id="team.id" :title="team.heading" tone="navy">
     <p class="type-body max-w-[65ch]">{{ team.text }}</p>
-    <ul class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+    <!-- Phones: a list of rows with a small photo beside the text.
+         Wider screens: a grid of faces with the text underneath. -->
+    <ul
+      class="mt-10 divide-y divide-white/15 border-y border-white/15 sm:mt-14 sm:grid sm:grid-cols-2 sm:gap-x-8 sm:gap-y-14 sm:divide-y-0 sm:border-y-0 md:grid-cols-3 lg:grid-cols-4"
+    >
       <li
         v-for="member in teamMembers"
         :key="member.slug"
-        class="hover:border-brand-royal focus-within:border-brand-royal relative flex gap-5 rounded-lg border border-transparent bg-white p-5 transition-colors sm:flex-col sm:gap-0 sm:p-6"
+        class="group relative flex items-center gap-5 py-5 sm:block sm:py-0"
       >
-        <!-- Phones: small photo beside the text. Wider screens: photo on top. -->
+        <!-- The ring gives photos with very different backgrounds one shared
+             edge; it turns sky blue when the member is hovered or focused. -->
         <NuxtImg
           :src="member.headshot"
           alt=""
@@ -21,26 +26,28 @@ import { teamMembers } from '~/data/team'
           densities="x1 x2"
           format="webp"
           loading="lazy"
-          class="size-20 shrink-0 rounded-full object-cover sm:size-36"
+          class="group-hover:ring-brand-sky group-focus-within:ring-brand-sky size-20 shrink-0 rounded-full object-cover ring-2 ring-white/25 transition-shadow group-focus-within:ring-4 group-hover:ring-4 sm:size-36"
         />
-        <div class="flex min-w-0 flex-1 flex-col sm:mt-5">
-          <h3 class="type-card">
-            <!-- The link's ::after covers the card, so the whole card is clickable. -->
-            <NuxtLink
-              :to="`/${member.slug}`"
-              class="rounded-sm after:absolute after:inset-0 after:rounded-lg"
+        <div class="min-w-0 flex-1 sm:mt-5">
+          <div class="flex items-center gap-1">
+            <h3 class="type-card">
+              <!-- The link's ::after covers the whole item, so all of it is clickable. -->
+              <NuxtLink
+                :to="`/${member.slug}`"
+                class="rounded-sm underline-offset-4 group-hover:underline after:absolute after:inset-0"
+              >
+                {{ member.name }}
+              </NuxtLink>
+            </h3>
+            <a
+              :href="member.linkedinUrl"
+              :aria-label="`${member.name} on LinkedIn`"
+              class="text-brand-mist relative z-10 -my-2.5 inline-flex size-11 shrink-0 items-center justify-center rounded-md transition-colors hover:text-white"
             >
-              {{ member.name }}
-            </NuxtLink>
-          </h3>
-          <p class="type-small mt-1 mb-3">{{ member.role }}</p>
-          <a
-            :href="member.linkedinUrl"
-            :aria-label="`${member.name} on LinkedIn`"
-            class="hover:text-brand-royal relative z-10 -m-2.5 mt-auto inline-flex size-11 items-center justify-center self-start rounded-md text-slate-600 transition-colors"
-          >
-            <IconLinkedin class="size-5" />
-          </a>
+              <IconLinkedin class="size-5" />
+            </a>
+          </div>
+          <p class="type-small mt-1 text-slate-300">{{ member.role }}</p>
         </div>
       </li>
     </ul>
