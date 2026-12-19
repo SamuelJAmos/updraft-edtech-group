@@ -6,7 +6,7 @@
     >
       Skip to content
     </a>
-    <!-- The navbar and footer are added here in phase 3. -->
+    <SiteNavbar />
     <main id="main" class="flex-1">
       <slot />
     </main>
