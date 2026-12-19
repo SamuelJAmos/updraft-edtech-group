@@ -1,46 +1,45 @@
 # Updraft Website
 
-TO DO 
+TO DO
 
 Add site map and robots.txt
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+This is a static [Nuxt 4](https://nuxt.com/) site. It is being rebuilt on the `redesign` branch; see [docs/redesign-spec.md](docs/redesign-spec.md) for the plan and ground rules.
 
 ## Getting Started
 
-First, run the development server:
+Use Node.js 24 (see `engines` in `package.json`).
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+- `npm run dev` - start the development server
+- `npm run build` - generate the static site into `.output/public` (`nuxt generate`)
+- `npm run preview` - preview the generated site locally
+- `npm run lint` - run ESLint
+- `npm run typecheck` - check TypeScript types
+- `npm run format` - format files with Prettier
 
-## Important Resources
+## Project layout
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [Vercel GitHub Deployments](https://vercel.com/docs/deployments/git/vercel-for-github) - the official Vercel documentation for GitHub Deployments
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- `app/` - the Nuxt application (pages, components, layouts)
+- `app/data/` - site content (team members, site text); edit text here, not in components
+- `app/assets/css/main.css` - design tokens: brand colors, fonts and the type scale
+- `public/` - files served as they are: images, `flyer.pdf`, `AdaptiveReader.pdf`
+- `docs/` - the redesign spec and review documents
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Vercel deploys production from `main` and builds a preview for every other branch. `vercel.json` tells Vercel to build this project as a static Nuxt site.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- [Nuxt documentation](https://nuxt.com/docs)
+- [Vercel GitHub Deployments](https://vercel.com/docs/deployments/git/vercel-for-github)
 
 ## Helpful Inspiration
 

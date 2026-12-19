@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens. Every brand color and font is defined here once;
+ * components use only these tokens, so a member decision is a one-line change.
+ * The four blues come from public/images/logo/updraftLogo.svg.
+ */
+@theme static {
+  --color-brand-navy: #22365a; /* headings, footer and hero backgrounds */
+  --color-brand-royal: #334eaa; /* links, buttons, active nav state */
+  --color-brand-sky: #7096d1; /* accents, icons, borders, large text only */
+  --color-brand-mist: #bad6eb; /* section tints, card backgrounds, dividers */
+
+  --font-serif:
+    'Source Serif 4', Georgia, 'Times New Roman', serif; /* headings */
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif; /* body and UI */
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem; /* room for the sticky navbar when jumping to anchors */
+  }
+
+  body {
+    @apply bg-white font-sans text-slate-700 antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-brand-royal outline-2 outline-offset-2;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/*
+ * Type scale. One set of sizes for the whole site:
+ * hero 48-60px, section headings 30-36px, card titles 18-20px, body 16-18px.
+ */
+@layer components {
+  .type-hero {
+    @apply text-brand-navy font-serif text-5xl leading-[1.08] font-semibold tracking-tight text-balance sm:text-6xl;
+  }
+
+  .type-section {
+    @apply text-brand-navy font-serif text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl;
+  }
+
+  .type-card {
+    @apply text-brand-navy font-serif text-lg leading-snug font-semibold sm:text-xl;
+  }
+
+  .type-lead {
+    @apply text-lg leading-[1.6] text-pretty sm:text-xl;
+  }
+
+  .type-body {
+    @apply text-base leading-[1.6] text-pretty sm:text-lg;
+  }
+
+  .type-small {
+    @apply text-sm leading-normal;
+  }
+
+  /* On navy backgrounds, headings and focus rings switch to light colors. */
+  .on-navy {
+    @apply text-slate-200;
+  }
+
+  .on-navy :is(.type-hero, .type-section, .type-card) {
+    @apply text-white;
+  }
+
+  .on-navy :focus-visible {
+    @apply outline-white;
+  }
+}
