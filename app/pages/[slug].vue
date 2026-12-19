@@ -97,6 +97,8 @@ useSchemaOrg([
           height="2200"
           sizes="400px md:720px"
           format="webp"
+          fetchpriority="high"
+          :preload="{ fetchPriority: 'high' }"
           class="h-auto w-full rounded-lg border border-slate-200"
         />
       </BaseContainer>
