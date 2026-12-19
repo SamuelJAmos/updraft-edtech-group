@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite'
+import { teamMembers } from './app/data/team'
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
@@ -16,6 +17,12 @@ export default defineNuxtConfig({
       { name: 'Source Serif 4', provider: 'google', weights: ['400 700'] },
       { name: 'Inter', provider: 'google', weights: ['400 700'] },
     ],
+  },
+  // Every member page is generated as its own HTML file.
+  nitro: {
+    prerender: {
+      routes: teamMembers.map((member) => `/${member.slug}`),
+    },
   },
   app: {
     head: {

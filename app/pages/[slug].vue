@@ -1,0 +1,82 @@
+<script setup lang="ts">
+// One page per team member, at the same URLs as the old site (e.g. /Berj-Akian).
+import { teamMembers } from '~/data/team'
+
+const route = useRoute()
+const found = teamMembers.find((item) => item.slug === route.params.slug)
+
+if (!found) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true,
+  })
+}
+
+const member = found
+
+useHead({ title: member.name })
+</script>
+
+<template>
+  <article>
+    <div class="border-b border-slate-200 bg-slate-50 py-10 sm:py-14">
+      <BaseContainer narrow>
+        <NuxtLink
+          to="/#team"
+          class="text-brand-royal hover:text-brand-navy inline-flex items-center gap-2 rounded-sm font-semibold"
+        >
+          <svg
+            viewBox="0 0 20 20"
+            class="size-4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 4l-6 6 6 6" />
+          </svg>
+          Back to team
+        </NuxtLink>
+
+        <div class="mt-8 flex flex-col gap-6 sm:flex-row sm:items-center">
+          <img
+            :src="member.headshot"
+            alt=""
+            width="144"
+            height="144"
+            class="size-28 shrink-0 rounded-full object-cover sm:size-36"
+          />
+          <div>
+            <h1 class="type-section">{{ member.name }}</h1>
+            <p class="type-lead mt-2">{{ member.role }}</p>
+            <a
+              :href="member.linkedinUrl"
+              :aria-label="`${member.name} on LinkedIn`"
+              class="text-brand-royal hover:text-brand-navy mt-4 inline-flex min-h-11 items-center gap-2 rounded-sm font-semibold"
+            >
+              <IconLinkedin class="size-5" />
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </BaseContainer>
+    </div>
+
+    <!-- Until members approve bios as page text, the bio is the original
+         one-page document image, sized to fit the screen. -->
+    <div class="bg-white py-10 sm:py-14">
+      <BaseContainer narrow>
+        <img
+          :src="member.bioImage"
+          :alt="`Biography of ${member.name}, shown as an image of a one-page document.`"
+          width="1700"
+          height="2200"
+          class="h-auto w-full rounded-lg border border-slate-200"
+        />
+      </BaseContainer>
+    </div>
+  </article>
+</template>
