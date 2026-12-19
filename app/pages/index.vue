@@ -3,5 +3,6 @@
     <HomeHero />
     <HomeChallenge />
     <HomeWhoWeAre />
+    <HomePartner />
   </div>
 </template>
