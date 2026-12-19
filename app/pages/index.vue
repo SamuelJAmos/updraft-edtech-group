@@ -4,5 +4,6 @@
     <HomeChallenge />
     <HomeWhoWeAre />
     <HomePartner />
+    <HomeValue />
   </div>
 </template>
