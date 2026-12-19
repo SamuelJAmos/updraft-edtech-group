@@ -13,11 +13,13 @@ import { teamMembers } from '~/data/team'
         class="hover:border-brand-royal focus-within:border-brand-royal relative flex gap-5 rounded-lg border border-transparent bg-white p-5 transition-colors sm:flex-col sm:gap-0 sm:p-6"
       >
         <!-- Phones: small photo beside the text. Wider screens: photo on top. -->
-        <img
+        <NuxtImg
           :src="member.headshot"
           alt=""
           width="144"
           height="144"
+          densities="x1 x2"
+          format="webp"
           loading="lazy"
           class="size-20 shrink-0 rounded-full object-cover sm:size-36"
         />

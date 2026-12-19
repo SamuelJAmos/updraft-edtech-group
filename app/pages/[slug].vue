@@ -42,11 +42,13 @@ useHead({ title: member.name })
         </NuxtLink>
 
         <div class="mt-8 flex flex-col gap-6 sm:flex-row sm:items-center">
-          <img
+          <NuxtImg
             :src="member.headshot"
             alt=""
             width="144"
             height="144"
+            densities="x1 x2"
+            format="webp"
             class="size-28 shrink-0 rounded-full object-cover sm:size-36"
           />
           <div>
@@ -69,11 +71,13 @@ useHead({ title: member.name })
          one-page document image, sized to fit the screen. -->
     <div class="bg-white py-10 sm:py-14">
       <BaseContainer narrow>
-        <img
+        <NuxtImg
           :src="member.bioImage"
           :alt="`Biography of ${member.name}, shown as an image of a one-page document.`"
           width="1700"
           height="2200"
+          sizes="400px md:720px"
+          format="webp"
           class="h-auto w-full rounded-lg border border-slate-200"
         />
       </BaseContainer>

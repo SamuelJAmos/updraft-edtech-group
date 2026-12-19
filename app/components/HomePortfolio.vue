@@ -12,11 +12,13 @@ import { portfolio } from '~/data/home'
         class="flex w-full max-w-sm flex-col rounded-lg border border-slate-200 bg-white p-6 sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
       >
         <div class="flex h-24 items-center justify-center">
-          <img
+          <NuxtImg
             :src="company.logo"
             :alt="`${company.name} logo`"
             :width="company.logoWidth"
             :height="company.logoHeight"
+            sizes="320px"
+            format="webp"
             loading="lazy"
             class="max-h-full w-auto max-w-full object-contain"
           />
