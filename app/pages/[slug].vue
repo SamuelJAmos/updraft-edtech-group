@@ -1,5 +1,6 @@
 <script setup lang="ts">
 // One page per team member, at the same URLs as the old site (e.g. /Berj-Akian).
+import { site } from '~/data/site'
 import { teamMembers } from '~/data/team'
 
 const route = useRoute()
@@ -15,7 +16,25 @@ if (!found) {
 
 const member = found
 
-useHead({ title: member.name })
+// The page title becomes "Name | Updraft EdTech Group".
+useSeoMeta({
+  title: member.name,
+  description: `${member.name}, ${member.role}. Member of ${site.name}.`,
+})
+
+// Schema.org data: this page is about a person who belongs to the organization.
+useSchemaOrg([
+  definePerson({
+    // An id of its own keeps this person separate from the organization's data.
+    '@id': `${site.url}/${member.slug}#person`,
+    name: member.name,
+    jobTitle: member.role,
+    image: member.headshot,
+    url: `${site.url}/${member.slug}`,
+    sameAs: [member.linkedinUrl],
+    memberOf: { '@id': `${site.url}/#identity` },
+  }),
+])
 </script>
 
 <template>
