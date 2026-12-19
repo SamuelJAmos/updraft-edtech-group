@@ -6,5 +6,6 @@
     <HomePartner />
     <HomeValue />
     <HomePortfolio />
+    <HomeTeam />
   </div>
 </template>
