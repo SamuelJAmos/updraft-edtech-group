@@ -7,5 +7,6 @@
     <HomeValue />
     <HomePortfolio />
     <HomeTeam />
+    <HomeContact />
   </div>
 </template>
