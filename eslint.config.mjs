@@ -1,7 +1,15 @@
-// Minimal flat config so `npm run lint` runs on the fresh project.
-// Vue and TypeScript rules come with the lint tooling added in phase 2.
-export default [
+// @ts-check
+import withNuxt from './.nuxt/eslint.config.mjs'
+
+// Nuxt's generated config covers Vue and TypeScript. Formatting is left to Prettier.
+export default withNuxt(
   {
-    ignores: ['.nuxt/', '.output/', '.vercel/', 'node_modules/', 'public/'],
+    ignores: ['public/'],
   },
-]
+  {
+    rules: {
+      // Match Prettier, which writes void elements as <img />.
+      'vue/html-self-closing': ['warn', { html: { void: 'always' } }],
+    },
+  },
+)
