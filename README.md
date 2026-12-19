@@ -23,11 +23,14 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 - `npm run build` - generate the static site into `.output/public` (`nuxt generate`)
 - `npm run preview` - preview the generated site locally
 - `npm run lint` - run ESLint
+- `npm run typecheck` - check TypeScript types
 - `npm run format` - format files with Prettier
 
 ## Project layout
 
 - `app/` - the Nuxt application (pages, components, layouts)
+- `app/data/` - site content (team members, site text); edit text here, not in components
+- `app/assets/css/main.css` - design tokens: brand colors, fonts and the type scale
 - `public/` - files served as they are: images, `flyer.pdf`, `AdaptiveReader.pdf`
 - `docs/` - the redesign spec and review documents
 
